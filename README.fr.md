@@ -6,7 +6,7 @@
 
 ## 🎯 L'objectif
 
-> **Guia do Conhecimento** est une carte du savoir ouverte et gratuite : **55357 liens** organisés en **9 secteurs**, **72 domaines** et **38 métiers**, pour que **tout le monde** trouve les meilleurs sites, cours, outils, dépôts, listes awesome, communautés et utilitaires de son domaine : développement, données, sécurité, design, montage vidéo, cinéma, photographie, musique, marketing, trafic payant, ventes, finance, droit, santé, sciences, éducation, langues et bien plus. Chaque domaine commence par des **essentiels sélectionnés à la main**, propose une section d'**intelligence artificielle appliquée à ce métier** et se poursuit avec les liens des meilleures listes de référence de la communauté. Chaque métier dispose en plus de **1000 dépôts d'IA**. Chaque lien est accompagné d'une description, et le guide entier est disponible en **12 langues**.
+> **Guia do Conhecimento** est une carte du savoir ouverte et gratuite : **55358 liens** organisés en **9 secteurs**, **72 domaines** et **38 métiers**, pour que **tout le monde** trouve les meilleurs sites, cours, outils, dépôts, listes awesome, communautés et utilitaires de son domaine : développement, données, sécurité, design, montage vidéo, cinéma, photographie, musique, marketing, trafic payant, ventes, finance, droit, santé, sciences, éducation, langues et bien plus. Chaque domaine commence par des **essentiels sélectionnés à la main**, propose une section d'**intelligence artificielle appliquée à ce métier** et se poursuit avec les liens des meilleures listes de référence de la communauté. Chaque métier dispose en plus de **1000 dépôts d'IA**. Chaque lien est accompagné d'une description, et le guide entier est disponible en **12 langues**.
 
 - 🗂️ [Catalogue des domaines](i18n/fr/areas/CATALOGO.md): les 72 domaines, par secteur, avec le nombre de liens.
 - 🧭 [Parcours par métier](i18n/fr/trilhas/README.md): 38 parcours, de développeur front-end à filmmaker, de traffic manager à enseignant.
@@ -134,7 +134,7 @@
   - [👥 RH et gestion des personnes](i18n/fr/areas/negocios/rh-pessoas.md) — Recrutement, culture, onboarding, rémunération et leadership.
   - [⚖️ Juridique et droit](i18n/fr/areas/negocios/juridico.md) — Législation, droit du numérique, contrats et lawtech.
   - [🛟 Support client et Customer Success](i18n/fr/areas/negocios/atendimento-suporte.md) — Support, réussite client, help desk et base de connaissances.
-- [🔬 **Sciences, santé et éducation**](i18n/fr/areas/ciencia-educacao/README.md) — 🔗 2238
+- [🔬 **Sciences, santé et éducation**](i18n/fr/areas/ciencia-educacao/README.md) — 🔗 2239
   - [➗ Mathématiques et statistiques](i18n/fr/areas/ciencia-educacao/matematica.md) — Des bases au niveau avancé, statistiques, analyse et algèbre linéaire.
   - [🔭 Physique et astronomie](i18n/fr/areas/ciencia-educacao/fisica-astronomia.md) — Physique, astronomie, astrophysique et sciences spatiales.
   - [⚗️ Chimie](i18n/fr/areas/ciencia-educacao/quimica.md) — Chimie générale, computationnelle et outils de laboratoire.
@@ -208,7 +208,7 @@
 
 ## 🤖 L'IA dans tous les domaines
 
-> Chaque page de domaine a une section IA : 2465 liens sur l'IA au total, dont 734 essentiels sélectionnés à la main. Outils du métier, skills, plugins et MCP pour agents, cours gratuits, guides de prompts, réglementation et usage responsable.
+> Chaque page de domaine a une section IA : 2466 liens sur l'IA au total, dont 735 essentiels sélectionnés à la main. Outils du métier, skills, plugins et MCP pour agents, cours gratuits, guides de prompts, réglementation et usage responsable.
 
 - [🤖 **L'IA pour tous les domaines**](i18n/fr/ia/README.md): la section IA de chaque domaine, par secteur, au même endroit.
 - 💡 Exemples : [Montage vidéo](i18n/fr/areas/criacao/edicao-de-video.md#-lia-pour-montage-vidéo) · [Trafic payant](i18n/fr/areas/marketing-vendas/trafego-pago.md#-lia-pour-trafic-payant) · [Juridique et droit](i18n/fr/areas/negocios/juridico.md#-lia-pour-juridique-et-droit) · [Médecine et santé](i18n/fr/areas/ciencia-educacao/saude.md#-lia-pour-médecine-et-santé) · [Éducation et enseignement](i18n/fr/areas/ciencia-educacao/educacao.md#-lia-pour-éducation-et-enseignement) · [QA et tests](i18n/fr/areas/tecnologia/qa-testes.md#-lia-pour-qa-et-tests) · [Comptabilité et fiscalité](i18n/fr/areas/negocios/contabilidade.md#-lia-pour-comptabilité-et-fiscalité) · [Design UI/UX](i18n/fr/areas/criacao/design-ui-ux.md#-lia-pour-design-uiux).
@@ -262,15 +262,15 @@
 
 | Indicateur | Valeur |
 |---|---|
-| 🔗 Liens dans le catalogue des domaines | 17357 |
-| 🧬 URL uniques dans le catalogue | 15493 |
+| 🔗 Liens dans le catalogue des domaines | 17358 |
+| 🧬 URL uniques dans le catalogue | 15494 |
 | 🗂️ Secteurs / domaines | 9 / 72 |
-| ⭐ Essentiels sélectionnés à la main | 1998 |
-| 🤖 Liens IA dans les domaines | 2465 |
+| ⭐ Essentiels sélectionnés à la main | 1999 |
+| 🤖 Liens IA dans les domaines | 2466 |
 | 🧠 Dépôts d'IA par métier (uniques) | 38000 (26307) |
 | 📋 Listes de référence utilisées comme sources | 397 |
 | 🌍 Langues du guide | 12 |
-| 🧾 Par type | 🌐 site 8638 · 📦 dépôt 6084 · 🛠️ outil 661 · 📖 documentation 616 · 🎓 cours 281 · 📋 liste awesome 224 · 👥 communauté 183 · 🎬 vidéo 174 · 📚 livre 150 · 📱 appli 137 · 📺 chaîne 118 · 📄 article scientifique 91 |
+| 🧾 Par type | 🌐 site 8638 · 📦 dépôt 6084 · 🛠️ outil 662 · 📖 documentation 616 · 🎓 cours 281 · 📋 liste awesome 224 · 👥 communauté 183 · 🎬 vidéo 174 · 📚 livre 150 · 📱 appli 137 · 📺 chaîne 118 · 📄 article scientifique 91 |
 
 | Secteur | Contenu | Domaines | 🔗 Liens |
 |---|---|:--:|:--:|
@@ -280,7 +280,7 @@
 | [🎬 Design et création](i18n/fr/areas/criacao/README.md) | Design, vidéo, cinéma, ressources audiovisuelles, photographie, animation, audio et écriture. | 9 | 1895 |
 | [📈 Marketing et ventes](i18n/fr/areas/marketing-vendas/README.md) | Marketing digital, trafic payant, SEO, réseaux sociaux, ventes et e-commerce. | 6 | 1170 |
 | [💼 Affaires et gestion](i18n/fr/areas/negocios/README.md) | Entrepreneuriat, produit, projets, finance, ressources humaines et juridique. | 8 | 1622 |
-| [🔬 Sciences, santé et éducation](i18n/fr/areas/ciencia-educacao/README.md) | Sciences exactes et du vivant, santé, sciences humaines, langues et enseignement. | 11 | 2238 |
+| [🔬 Sciences, santé et éducation](i18n/fr/areas/ciencia-educacao/README.md) | Sciences exactes et du vivant, santé, sciences humaines, langues et enseignement. | 11 | 2239 |
 | [🧭 Carrière et productivité](i18n/fr/areas/carreira/README.md) | Offres d'emploi, télétravail, freelance, productivité, communautés et accessibilité. | 5 | 997 |
 | [🧰 Outils et utilitaires](i18n/fr/areas/ferramentas/README.md) | Outils en ligne, applis par système, self-hosting, API et ressources gratuites. | 9 | 2373 |
 

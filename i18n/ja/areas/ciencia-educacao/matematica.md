@@ -1,6 +1,6 @@
 # ➗ 数学と統計
 
-> 基礎から応用まで、統計、微積分、線形代数。 この分野には**210件のリンク**があります。内訳は、厳選リンクが15件、AI関連が40件、残りの155件は5件のキュレーションリストから集めたものです。
+> 基礎から応用まで、統計、微積分、線形代数。 この分野には**211件のリンク**があります。内訳は、厳選リンクが15件、AI関連が41件、残りの155件は5件のキュレーションリストから集めたものです。
 
 [← 🔬 科学、医療、教育](README.md) · [🗂️ 分野カタログ](../CATALOGO.md) · [🏠 ホーム](../../../../README.ja.md)
 
@@ -11,7 +11,7 @@
 > 気になるセクションへ直接移動できます。横の数字はリンクの件数です。
 
 [⭐ まずはここから](#-まずはここから) <sub>15</sub> <br>
-[🤖 数学と統計のAI](#-数学と統計のai) <sub>40</sub> <br>
+[🤖 数学と統計のAI](#-数学と統計のai) <sub>41</sub> <br>
 [🟢 線形アルゲブラ](#-線形アルゲブラ) <sub>12</sub> <br>
 [🟠 AP またはカレッジ・カルキュラス BC](#-ap-またはカレッジカルキュラス-bc) <sub>7</sub> <br>
 [🟢 多変性カルキュラス](#-多変性カルキュラス) <sub>7</sub> <br>
@@ -52,6 +52,7 @@
 
 - [Lean Copilot](https://github.com/lean-dojo/LeanCopilot) - LLM を Lean の証拠アシスタントに統合し、戦術を提案し、自動的に証明を探します。オープンソース.
 - [LeanDojo (Caltech)](https://leandojo.org/) - LeanDojo、LeanAgent、LeanCopilotおよびIA-assisted正式なテストベンチマークが付いているCaltechグループポータル。 自由で開いて下さい。
+- [TheoremOS Practice](https://app.theoremos.top/practice.html?lang=en) - Demonstração interativa gratuita para acompanhar uma tentativa de prova em Lean 4, ler o diagnóstico e conferir a correção.
 - [Aristotle (Harmonic)](https://aristotle.harmonic.fun/) - 自然言語の変異からリーンで証拠と正式化を生成し、機械検証を行うAIエージェント。
 - [Wolfram AI Assistant](https://www.wolfram.com/notebook-assistant-llm-kit/) - 自然言語をWolframコードに変換し、有料(サブスクリプションに含まれています)。
 - [Mathpix](https://mathpix.com/) - OCRとAIで、数式を画像に変換し、PDFをLaTeX、MarkdownおよびDOCXに変換します。無料トライアルや有料プランがあります。

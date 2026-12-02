@@ -1,6 +1,6 @@
 # 🗂️ Catalogue des domaines
 
-> **17357 liens** (15493 URL uniques) dans **72 domaines** répartis en **9 secteurs**. Cliquez sur un domaine pour ouvrir sa page.
+> **17358 liens** (15494 URL uniques) dans **72 domaines** répartis en **9 secteurs**. Cliquez sur un domaine pour ouvrir sa page.
 
 [🏠 Accueil](../../../README.fr.md) · [🧭 Parcours par métier](../trilhas/README.md) · [🤖 L'IA pour tous les domaines](../ia/README.md)
 
@@ -97,11 +97,11 @@
 
 ## 🔬 Sciences, santé et éducation
 
-> Sciences exactes et du vivant, santé, sciences humaines, langues et enseignement. **🔗 2238** · [Ouvrir le secteur](./ciencia-educacao/README.md)
+> Sciences exactes et du vivant, santé, sciences humaines, langues et enseignement. **🔗 2239** · [Ouvrir le secteur](./ciencia-educacao/README.md)
 
 | Domaine | Contenu | 🔗 Liens | ⭐ Essentiels |
 |---|---|:--:|:--:|
-| [➗ Mathématiques et statistiques](./ciencia-educacao/matematica.md) | Des bases au niveau avancé, statistiques, analyse et algèbre linéaire. | 210 | 25 |
+| [➗ Mathématiques et statistiques](./ciencia-educacao/matematica.md) | Des bases au niveau avancé, statistiques, analyse et algèbre linéaire. | 211 | 26 |
 | [🔭 Physique et astronomie](./ciencia-educacao/fisica-astronomia.md) | Physique, astronomie, astrophysique et sciences spatiales. | 181 | 25 |
 | [⚗️ Chimie](./ciencia-educacao/quimica.md) | Chimie générale, computationnelle et outils de laboratoire. | 210 | 27 |
 | [🧬 Biologie et bio-informatique](./ciencia-educacao/biologia.md) | Biologie, génétique, bio-informatique et sciences de la vie. | 208 | 26 |

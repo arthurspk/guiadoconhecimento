@@ -8,7 +8,7 @@
 
 | Domaine | Contenu | 🔗 Liens | ⭐ Essentiels |
 |---|---|:--:|:--:|
-| [➗ **Mathématiques et statistiques**](./matematica.md) | Des bases au niveau avancé, statistiques, analyse et algèbre linéaire. | 210 | 25 |
+| [➗ **Mathématiques et statistiques**](./matematica.md) | Des bases au niveau avancé, statistiques, analyse et algèbre linéaire. | 211 | 26 |
 | [🔭 **Physique et astronomie**](./fisica-astronomia.md) | Physique, astronomie, astrophysique et sciences spatiales. | 181 | 25 |
 | [⚗️ **Chimie**](./quimica.md) | Chimie générale, computationnelle et outils de laboratoire. | 210 | 27 |
 | [🧬 **Biologie et bio-informatique**](./biologia.md) | Biologie, génétique, bio-informatique et sciences de la vie. | 208 | 26 |
@@ -32,7 +32,7 @@
 - [IMPA](https://impa.br/) - Institut de mathématiques pures et appliquées, référence en recherche et post-gradation en mathématiques au Brésil. <sub>🇧🇷 pt-BR</sub>
 - [Matemática Multimídia (Unicamp)](https://m3.ime.unicamp.br/) - Vidéos, audios, logiciels et expériences mathématiques pour le lycée produit par Unicamp. <sub>🇧🇷 pt-BR</sub>
 
-→ [Voir les 210 liens de Mathématiques et statistiques](./matematica.md)
+→ [Voir les 211 liens de Mathématiques et statistiques](./matematica.md)
 
 ### 🔭 Physique et astronomie
 

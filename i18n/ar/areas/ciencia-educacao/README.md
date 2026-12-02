@@ -8,7 +8,7 @@
 
 | المجال | ما يغطيه | 🔗 الروابط | ⭐ الأساسيات |
 |---|---|:--:|:--:|
-| [➗ **الرياضيات والإحصاء**](./matematica.md) | من الأساسيات إلى المستوى المتقدم، والإحصاء والتفاضل والتكامل والجبر الخطي. | 210 | 25 |
+| [➗ **الرياضيات والإحصاء**](./matematica.md) | من الأساسيات إلى المستوى المتقدم، والإحصاء والتفاضل والتكامل والجبر الخطي. | 211 | 26 |
 | [🔭 **الفيزياء وعلم الفلك**](./fisica-astronomia.md) | الفيزياء وعلم الفلك والفيزياء الفلكية وعلوم الفضاء. | 181 | 25 |
 | [⚗️ **الكيمياء**](./quimica.md) | الكيمياء العامة والحاسوبية وأدوات المختبر. | 210 | 27 |
 | [🧬 **الأحياء والمعلوماتية الحيوية**](./biologia.md) | الأحياء وعلم الوراثة والمعلوماتية الحيوية وعلوم الحياة. | 208 | 26 |
@@ -32,7 +32,7 @@
 - [IMPA](https://impa.br/) - Institute of Pure and Applied Mathematics, reference in research and post-graduation in mathematics in Brazil. <sub>🇧🇷 pt-BR</sub>
 - [Matemática Multimídia (Unicamp)](https://m3.ime.unicamp.br/) - Videos, audios, software and math experiments for high school produced by Unicamp. <sub>🇧🇷 pt-BR</sub>
 
-→ [عرض الروابط الـ 210 كلها في الرياضيات والإحصاء](./matematica.md)
+→ [عرض الروابط الـ 211 كلها في الرياضيات والإحصاء](./matematica.md)
 
 ### 🔭 الفيزياء وعلم الفلك
 

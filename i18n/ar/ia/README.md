@@ -1,6 +1,6 @@
 # 🤖 الذكاء الاصطناعي لكل المجالات
 
-> غيّر الذكاء الاصطناعي العمل في معظم المهن بالفعل. يضم هذا الدليل **2465 رابطًا عن الذكاء الاصطناعي**، منها **734 رابطًا أساسيًا منتقى بعناية**، موزعة على المجالات: في كل صفحة مجال قسم للذكاء الاصطناعي فيه أدوات وskills وخوادم MCP ودورات وأدلة كتابة الأوامر وصفحات الاستخدام المسؤول الخاصة بتلك المهنة.
+> غيّر الذكاء الاصطناعي العمل في معظم المهن بالفعل. يضم هذا الدليل **2466 رابطًا عن الذكاء الاصطناعي**، منها **735 رابطًا أساسيًا منتقى بعناية**، موزعة على المجالات: في كل صفحة مجال قسم للذكاء الاصطناعي فيه أدوات وskills وخوادم MCP ودورات وأدلة كتابة الأوامر وصفحات الاستخدام المسؤول الخاصة بتلك المهنة.
 
 [🏠 الرئيسية](../../../README.ar.md) · [🗂️ فهرس المجالات](../areas/CATALOGO.md) · [🧠 مستودعات الذكاء الاصطناعي حسب المهنة](profissoes/README.md) · [📖 كيف تستخدم الذكاء الاصطناعي بمسؤولية](../../../docs/09-ia-em-todas-as-areas.md)
 
@@ -437,7 +437,7 @@
 
 | المجال | 🤖 روابط الذكاء الاصطناعي | عرض القسم |
 |---|:--:|---|
-| ➗ الرياضيات والإحصاء | 40 | [🤖 الذكاء الاصطناعي في الرياضيات والإحصاء](../areas/ciencia-educacao/matematica.md#-الذكاء-الاصطناعي-في-الرياضيات-والإحصاء) |
+| ➗ الرياضيات والإحصاء | 41 | [🤖 الذكاء الاصطناعي في الرياضيات والإحصاء](../areas/ciencia-educacao/matematica.md#-الذكاء-الاصطناعي-في-الرياضيات-والإحصاء) |
 | 🔭 الفيزياء وعلم الفلك | 11 | [🤖 الذكاء الاصطناعي في الفيزياء وعلم الفلك](../areas/ciencia-educacao/fisica-astronomia.md#-الذكاء-الاصطناعي-في-الفيزياء-وعلم-الفلك) |
 | ⚗️ الكيمياء | 40 | [🤖 الذكاء الاصطناعي في الكيمياء](../areas/ciencia-educacao/quimica.md#-الذكاء-الاصطناعي-في-الكيمياء) |
 | 🧬 الأحياء والمعلوماتية الحيوية | 38 | [🤖 الذكاء الاصطناعي في الأحياء والمعلوماتية الحيوية](../areas/ciencia-educacao/biologia.md#-الذكاء-الاصطناعي-في-الأحياء-والمعلوماتية-الحيوية) |
@@ -455,7 +455,7 @@
 
 - [Lean Copilot](https://github.com/lean-dojo/LeanCopilot) - It integrates LLMs to the Lean evidence Assistant to suggest tactics, premises and search for proof automatically; open source.
 - [LeanDojo (Caltech)](https://leandojo.org/) - Caltech Group Portal with LeanDojo, LeanAgent, LeanCopilot and IA-assisted formal test benchmarks; free and open.
-- [Aristotle (Harmonic)](https://aristotle.harmonic.fun/) - AI agent that generates evidence and formalizations in Lean from utterances in natural language, with machine verification.
+- [TheoremOS Practice](https://app.theoremos.top/practice.html?lang=en) - Demonstração interativa gratuita para acompanhar uma tentativa de prova em Lean 4, ler o diagnóstico e conferir a correção.
 
 **🔭 الفيزياء وعلم الفلك**
 

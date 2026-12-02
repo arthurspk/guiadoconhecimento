@@ -1,6 +1,6 @@
 # 🤖 すべての分野のAI
 
-> 人工知能は、ほとんどすべての職種の仕事をすでに変えました。このガイドには**AIリンクが2465件**あり、そのうち**厳選リンクは734件**です。各分野のページには、その職種向けのツール、スキル、MCP、コース、プロンプトガイド、責任ある利用のページをまとめたAIセクションがあります。
+> 人工知能は、ほとんどすべての職種の仕事をすでに変えました。このガイドには**AIリンクが2466件**あり、そのうち**厳選リンクは735件**です。各分野のページには、その職種向けのツール、スキル、MCP、コース、プロンプトガイド、責任ある利用のページをまとめたAIセクションがあります。
 
 [🏠 ホーム](../../../README.ja.md) · [🗂️ 分野カタログ](../areas/CATALOGO.md) · [🧠 職種別のAIリポジトリ](profissoes/README.md) · [📖 AIを責任を持って使うには](../../../docs/09-ia-em-todas-as-areas.md)
 
@@ -437,7 +437,7 @@
 
 | 分野 | 🤖 AIリンク | セクションを見る |
 |---|:--:|---|
-| ➗ 数学と統計 | 40 | [🤖 数学と統計のAI](../areas/ciencia-educacao/matematica.md#-数学と統計のai) |
+| ➗ 数学と統計 | 41 | [🤖 数学と統計のAI](../areas/ciencia-educacao/matematica.md#-数学と統計のai) |
 | 🔭 物理学と天文学 | 11 | [🤖 物理学と天文学のAI](../areas/ciencia-educacao/fisica-astronomia.md#-物理学と天文学のai) |
 | ⚗️ 化学 | 40 | [🤖 化学のAI](../areas/ciencia-educacao/quimica.md#-化学のai) |
 | 🧬 生物学とバイオインフォマティクス | 38 | [🤖 生物学とバイオインフォマティクスのAI](../areas/ciencia-educacao/biologia.md#-生物学とバイオインフォマティクスのai) |
@@ -455,7 +455,7 @@
 
 - [Lean Copilot](https://github.com/lean-dojo/LeanCopilot) - LLM を Lean の証拠アシスタントに統合し、戦術を提案し、自動的に証明を探します。オープンソース.
 - [LeanDojo (Caltech)](https://leandojo.org/) - LeanDojo、LeanAgent、LeanCopilotおよびIA-assisted正式なテストベンチマークが付いているCaltechグループポータル。 自由で開いて下さい。
-- [Aristotle (Harmonic)](https://aristotle.harmonic.fun/) - 自然言語の変異からリーンで証拠と正式化を生成し、機械検証を行うAIエージェント。
+- [TheoremOS Practice](https://app.theoremos.top/practice.html?lang=en) - Demonstração interativa gratuita para acompanhar uma tentativa de prova em Lean 4, ler o diagnóstico e conferir a correção.
 
 **🔭 物理学と天文学**
 

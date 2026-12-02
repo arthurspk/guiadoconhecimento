@@ -1,6 +1,6 @@
 # ➗ Matematica e Statistica
 
-> Dalle basi al livello avanzato, statistica, analisi e algebra lineare. **210 link** in quest'area: 15 essenziali scelti a mano, 40 di intelligenza artificiale e 155 raccolti da 5 liste curate.
+> Dalle basi al livello avanzato, statistica, analisi e algebra lineare. **211 link** in quest'area: 15 essenziali scelti a mano, 41 di intelligenza artificiale e 155 raccolti da 5 liste curate.
 
 [← 🔬 Scienza, Salute e Istruzione](README.md) · [🗂️ Catalogo delle aree](../CATALOGO.md) · [🏠 Home](../../../../README.it.md)
 
@@ -11,7 +11,7 @@
 > Vai direttamente alla sezione che ti interessa; il numero accanto è la quantità di link.
 
 [⭐ Parti da qui](#-parti-da-qui) <sub>15</sub> <br>
-[🤖 IA per Matematica e Statistica](#-ia-per-matematica-e-statistica) <sub>40</sub> <br>
+[🤖 IA per Matematica e Statistica](#-ia-per-matematica-e-statistica) <sub>41</sub> <br>
 [🟢 Algebra lineare](#-algebra-lineare) <sub>12</sub> <br>
 [🟠 AP o Collegio Calcolo BC](#-ap-o-collegio-calcolo-bc) <sub>7</sub> <br>
 [🟢 Calcolo multivariabile](#-calcolo-multivariabile) <sub>7</sub> <br>
@@ -52,6 +52,7 @@
 
 - [Lean Copilot](https://github.com/lean-dojo/LeanCopilot) - Esso integra LLMs all'assistente di prova Lean per suggerire tattiche, locali e la ricerca della prova automaticamente; open source.
 - [LeanDojo (Caltech)](https://leandojo.org/) - Portale del Gruppo Caltech con benchmark di prova formali LeanDojo, LeanAgent, LeanCopilot e IA; libero ed aperto.
+- [TheoremOS Practice](https://app.theoremos.top/practice.html?lang=en) - Demonstração interativa gratuita para acompanhar uma tentativa de prova em Lean 4, ler o diagnóstico e conferir a correção.
 - [Aristotle (Harmonic)](https://aristotle.harmonic.fun/) - Agente AI che genera prove e formalizzazioni a Lean da pronunciamenti in linguaggio naturale, con verifica della macchina.
 - [Wolfram AI Assistant](https://www.wolfram.com/notebook-assistant-llm-kit/) - Assistente con LLM all'interno di Mathematica/Wolfram/One che converte il linguaggio naturale in codice Wolfram; pagato (incluso negli abbonamenti).
 - [Mathpix](https://mathpix.com/) - OCR con AI che converte le formule in immagini e PDF a LaTeX, Markdown e DOCX; ha piani di prova gratuiti e pagati.

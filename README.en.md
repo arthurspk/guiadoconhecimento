@@ -6,7 +6,7 @@
 
 ## 🎯 The idea
 
-> **Guia do Conhecimento** is a free, open knowledge map: **55357 links** organized into **9 sectors**, **72 areas**, and **38 professions**, so that **anyone** can find the best websites, courses, tools, repositories, awesome lists, communities, and utilities for their field: development, data, security, design, video editing, film, photography, music, marketing, paid traffic, sales, finance, law, health, science, education, languages, and much more. Each area starts with **hand-picked essentials**, includes a section on **artificial intelligence applied to that profession**, and continues with links from the community's best curated lists. Each profession also has **1000 AI repositories**. Every link has a description, and the whole guide is available in **12 languages**.
+> **Guia do Conhecimento** is a free, open knowledge map: **55358 links** organized into **9 sectors**, **72 areas**, and **38 professions**, so that **anyone** can find the best websites, courses, tools, repositories, awesome lists, communities, and utilities for their field: development, data, security, design, video editing, film, photography, music, marketing, paid traffic, sales, finance, law, health, science, education, languages, and much more. Each area starts with **hand-picked essentials**, includes a section on **artificial intelligence applied to that profession**, and continues with links from the community's best curated lists. Each profession also has **1000 AI repositories**. Every link has a description, and the whole guide is available in **12 languages**.
 
 - 🗂️ [Area catalog](i18n/en/areas/CATALOGO.md): all 72 areas, by sector, with link counts.
 - 🧭 [Learning paths by profession](i18n/en/trilhas/README.md): 38 learning paths, from front-end developer to filmmaker, from traffic manager to teacher.
@@ -134,7 +134,7 @@
   - [👥 HR and People Management](i18n/en/areas/negocios/rh-pessoas.md) — Recruiting, culture, onboarding, compensation, and leadership.
   - [⚖️ Legal and Law](i18n/en/areas/negocios/juridico.md) — Legislation, digital law, contracts, and legal tech.
   - [🛟 Customer Service and Customer Success](i18n/en/areas/negocios/atendimento-suporte.md) — Support, customer success, help desk, and knowledge bases.
-- [🔬 **Science, Health, and Education**](i18n/en/areas/ciencia-educacao/README.md) — 🔗 2238
+- [🔬 **Science, Health, and Education**](i18n/en/areas/ciencia-educacao/README.md) — 🔗 2239
   - [➗ Mathematics and Statistics](i18n/en/areas/ciencia-educacao/matematica.md) — From basic to advanced, statistics, calculus, and linear algebra.
   - [🔭 Physics and Astronomy](i18n/en/areas/ciencia-educacao/fisica-astronomia.md) — Physics, astronomy, astrophysics, and space science.
   - [⚗️ Chemistry](i18n/en/areas/ciencia-educacao/quimica.md) — General and computational chemistry, and lab tools.
@@ -208,7 +208,7 @@
 
 ## 🤖 AI in every area
 
-> Every area page has an AI section: 2465 AI links in total, 734 of them hand-picked essentials. Profession-specific tools, skills, plugins, and MCPs for agents, free courses, prompt guides, regulation, and responsible use.
+> Every area page has an AI section: 2466 AI links in total, 735 of them hand-picked essentials. Profession-specific tools, skills, plugins, and MCPs for agents, free courses, prompt guides, regulation, and responsible use.
 
 - [🤖 **AI for every field**](i18n/en/ia/README.md): the AI section of each area, by sector, in one place.
 - 💡 Examples: [Video Editing](i18n/en/areas/criacao/edicao-de-video.md#-ai-for-video-editing) · [Paid Traffic](i18n/en/areas/marketing-vendas/trafego-pago.md#-ai-for-paid-traffic) · [Legal and Law](i18n/en/areas/negocios/juridico.md#-ai-for-legal-and-law) · [Medicine and Health](i18n/en/areas/ciencia-educacao/saude.md#-ai-for-medicine-and-health) · [Education and Teaching](i18n/en/areas/ciencia-educacao/educacao.md#-ai-for-education-and-teaching) · [QA and Testing](i18n/en/areas/tecnologia/qa-testes.md#-ai-for-qa-and-testing) · [Accounting and Tax](i18n/en/areas/negocios/contabilidade.md#-ai-for-accounting-and-tax) · [UI/UX Design](i18n/en/areas/criacao/design-ui-ux.md#-ai-for-uiux-design).
@@ -262,15 +262,15 @@
 
 | Metric | Value |
 |---|---|
-| 🔗 Links in the area catalog | 17357 |
-| 🧬 Unique URLs in the catalog | 15493 |
+| 🔗 Links in the area catalog | 17358 |
+| 🧬 Unique URLs in the catalog | 15494 |
 | 🗂️ Sectors / areas | 9 / 72 |
-| ⭐ Hand-picked essentials | 1998 |
-| 🤖 AI links in the areas | 2465 |
+| ⭐ Hand-picked essentials | 1999 |
+| 🤖 AI links in the areas | 2466 |
 | 🧠 AI repositories by profession (unique) | 38000 (26307) |
 | 📋 Curated lists used as sources | 397 |
 | 🌍 Guide languages | 12 |
-| 🧾 By type | 🌐 website 8638 · 📦 repository 6084 · 🛠️ tool 661 · 📖 documentation 616 · 🎓 course 281 · 📋 awesome list 224 · 👥 community 183 · 🎬 video 174 · 📚 book 150 · 📱 app 137 · 📺 channel 118 · 📄 research paper 91 |
+| 🧾 By type | 🌐 website 8638 · 📦 repository 6084 · 🛠️ tool 662 · 📖 documentation 616 · 🎓 course 281 · 📋 awesome list 224 · 👥 community 183 · 🎬 video 174 · 📚 book 150 · 📱 app 137 · 📺 channel 118 · 📄 research paper 91 |
 
 | Sector | What it covers | Areas | 🔗 Links |
 |---|---|:--:|:--:|
@@ -280,7 +280,7 @@
 | [🎬 Design and Creative](i18n/en/areas/criacao/README.md) | Design, video, film, audiovisual resources, photography, animation, audio, and writing. | 9 | 1895 |
 | [📈 Marketing and Sales](i18n/en/areas/marketing-vendas/README.md) | Digital marketing, paid traffic, SEO, social media, sales, and e-commerce. | 6 | 1170 |
 | [💼 Business and Management](i18n/en/areas/negocios/README.md) | Entrepreneurship, product, projects, finance, people, and legal. | 8 | 1622 |
-| [🔬 Science, Health, and Education](i18n/en/areas/ciencia-educacao/README.md) | Natural and life sciences, health, humanities, languages, and teaching. | 11 | 2238 |
+| [🔬 Science, Health, and Education](i18n/en/areas/ciencia-educacao/README.md) | Natural and life sciences, health, humanities, languages, and teaching. | 11 | 2239 |
 | [🧭 Career and Productivity](i18n/en/areas/carreira/README.md) | Jobs, remote work, freelancing, productivity, communities, and accessibility. | 5 | 997 |
 | [🧰 Tools and Utilities](i18n/en/areas/ferramentas/README.md) | Online tools, apps by system, self-hosting, APIs, and free resources. | 9 | 2373 |
 

@@ -1,6 +1,6 @@
 # ➗ Mathematik und Statistik
 
-> Von den Grundlagen bis zum Fortgeschrittenen, Statistik, Analysis und lineare Algebra. **210 Links** in diesem Bereich: 15 handverlesene Essentials, 40 zu künstlicher Intelligenz und 155 aus 5 kuratierten Listen.
+> Von den Grundlagen bis zum Fortgeschrittenen, Statistik, Analysis und lineare Algebra. **211 Links** in diesem Bereich: 15 handverlesene Essentials, 41 zu künstlicher Intelligenz und 155 aus 5 kuratierten Listen.
 
 [← 🔬 Wissenschaft, Gesundheit und Bildung](README.md) · [🗂️ Katalog der Bereiche](../CATALOGO.md) · [🏠 Startseite](../../../../README.de.md)
 
@@ -11,7 +11,7 @@
 > Springen Sie direkt zum gewünschten Abschnitt; die Zahl daneben gibt die Anzahl der Links an.
 
 [⭐ Hier starten](#-hier-starten) <sub>15</sub> <br>
-[🤖 KI für Mathematik und Statistik](#-ki-für-mathematik-und-statistik) <sub>40</sub> <br>
+[🤖 KI für Mathematik und Statistik](#-ki-für-mathematik-und-statistik) <sub>41</sub> <br>
 [🟢 Lineare Algebra](#-lineare-algebra) <sub>12</sub> <br>
 [🟠 AP oder College Calculus BC](#-ap-oder-college-calculus-bc) <sub>7</sub> <br>
 [🟢 Multivariabler Kalkül](#-multivariabler-kalkül) <sub>7</sub> <br>
@@ -52,6 +52,7 @@
 
 - [Lean Copilot](https://github.com/lean-dojo/LeanCopilot) - Es integriert LLMs in den Lean Evidenzassistenten, um Taktiken, Räumlichkeiten und die Suche nach Beweisen automatisch vorzuschlagen; Open Source.
 - [LeanDojo (Caltech)](https://leandojo.org/) - Caltech Group Portal mit LeanDojo, LeanAgent, LeanCopilot und IA-unterstützten formalen Testbenchmarks; kostenlos und offen.
+- [TheoremOS Practice](https://app.theoremos.top/practice.html?lang=en) - Demonstração interativa gratuita para acompanhar uma tentativa de prova em Lean 4, ler o diagnóstico e conferir a correção.
 - [Aristotle (Harmonic)](https://aristotle.harmonic.fun/) - KI-Agent, der Beweise und Formalisierungen in Lean aus Äußerungen in natürlicher Sprache mit maschineller Verifizierung generiert.
 - [Wolfram AI Assistant](https://www.wolfram.com/notebook-assistant-llm-kit/) - Assistent mit LLM in Mathematica/Wolfram/One, der natürliche Sprache in Wolfram-Code umwandelt; bezahlt (in Abonnements enthalten).
 - [Mathpix](https://mathpix.com/) - OCR mit AI, die Formeln in Bilder und PDFs zu LaTeX, Markdown und DOCX konvertiert; hat kostenlose Test- und kostenpflichtige Pläne.

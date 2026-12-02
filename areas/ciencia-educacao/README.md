@@ -8,7 +8,7 @@
 
 | Área | O que cobre | 🔗 Links | ⭐ Essenciais |
 |---|---|:--:|:--:|
-| [➗ **Matemática e Estatística**](./matematica.md) | Do básico ao avançado, estatística, cálculo e álgebra linear. | 210 | 25 |
+| [➗ **Matemática e Estatística**](./matematica.md) | Do básico ao avançado, estatística, cálculo e álgebra linear. | 211 | 26 |
 | [🔭 **Física e Astronomia**](./fisica-astronomia.md) | Física, astronomia, astrofísica e ciência espacial. | 181 | 25 |
 | [⚗️ **Química**](./quimica.md) | Química geral, computacional e ferramentas de laboratório. | 210 | 27 |
 | [🧬 **Biologia e Bioinformática**](./biologia.md) | Biologia, genética, bioinformática e ciências da vida. | 208 | 26 |
@@ -32,7 +32,7 @@
 - [IMPA](https://impa.br/) - Instituto de Matemática Pura e Aplicada, referência em pesquisa e pós-graduação em matemática no Brasil. <sub>🇧🇷 pt-BR</sub>
 - [Matemática Multimídia (Unicamp)](https://m3.ime.unicamp.br/) - Vídeos, áudios, softwares e experimentos de matemática para o ensino médio produzidos pela Unicamp. <sub>🇧🇷 pt-BR</sub>
 
-→ [Ver todos os 210 links de Matemática e Estatística](./matematica.md)
+→ [Ver todos os 211 links de Matemática e Estatística](./matematica.md)
 
 ### 🔭 Física e Astronomia
 

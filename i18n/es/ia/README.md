@@ -1,6 +1,6 @@
 # 🤖 IA para todas las áreas
 
-> La inteligencia artificial ya cambió el trabajo en casi todas las profesiones. Esta guía tiene **2465 links de IA**, de los cuales **734 son esenciales elegidos a mano**, distribuidos por las áreas: cada página de área tiene una sección de IA con herramientas, skills, MCPs, cursos, guías de prompts y páginas de uso responsable para esa profesión.
+> La inteligencia artificial ya cambió el trabajo en casi todas las profesiones. Esta guía tiene **2466 links de IA**, de los cuales **735 son esenciales elegidos a mano**, distribuidos por las áreas: cada página de área tiene una sección de IA con herramientas, skills, MCPs, cursos, guías de prompts y páginas de uso responsable para esa profesión.
 
 [🏠 Inicio](../../../README.es.md) · [🗂️ Catálogo de áreas](../areas/CATALOGO.md) · [🧠 Repositorios de IA por profesión](profissoes/README.md) · [📖 Cómo usar la IA con responsabilidad](../../../docs/09-ia-em-todas-as-areas.md)
 
@@ -437,7 +437,7 @@ Para profundizar: [✨ IA Generativa y LLMs](../areas/dados-ia/ia-generativa.md)
 
 | Área | 🤖 Links de IA | Ver la sección |
 |---|:--:|---|
-| ➗ Matemáticas y Estadística | 40 | [🤖 IA para Matemáticas y Estadística](../areas/ciencia-educacao/matematica.md#-ia-para-matemáticas-y-estadística) |
+| ➗ Matemáticas y Estadística | 41 | [🤖 IA para Matemáticas y Estadística](../areas/ciencia-educacao/matematica.md#-ia-para-matemáticas-y-estadística) |
 | 🔭 Física y Astronomía | 11 | [🤖 IA para Física y Astronomía](../areas/ciencia-educacao/fisica-astronomia.md#-ia-para-física-y-astronomía) |
 | ⚗️ Química | 40 | [🤖 IA para Química](../areas/ciencia-educacao/quimica.md#-ia-para-química) |
 | 🧬 Biología y Bioinformática | 38 | [🤖 IA para Biología y Bioinformática](../areas/ciencia-educacao/biologia.md#-ia-para-biología-y-bioinformática) |
@@ -455,7 +455,7 @@ Para profundizar: [✨ IA Generativa y LLMs](../areas/dados-ia/ia-generativa.md)
 
 - [Lean Copilot](https://github.com/lean-dojo/LeanCopilot) - Integra LLMs al asistente de pruebas Lean para sugerir tácticas, locales y buscar la prueba automáticamente; código abierto.
 - [LeanDojo (Caltech)](https://leandojo.org/) - Portal del Grupo Caltech con LeanDojo, LeanAgent, LeanCopilot y puntos de referencia para pruebas formales asistidos por IA; libre y abierto.
-- [Aristotle (Harmonic)](https://aristotle.harmonic.fun/) - Agente AI que genera evidencia y formalizaciones en Lean de pronunciamientos en lenguaje natural, con verificación automática.
+- [TheoremOS Practice](https://app.theoremos.top/practice.html?lang=en) - Demonstração interativa gratuita para acompanhar uma tentativa de prova em Lean 4, ler o diagnóstico e conferir a correção.
 
 **🔭 Física y Astronomía**
 

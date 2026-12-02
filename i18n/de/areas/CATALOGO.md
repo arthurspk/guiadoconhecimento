@@ -1,6 +1,6 @@
 # 🗂️ Katalog der Bereiche
 
-> **17357 Links** (15493 eindeutige URLs) in **72 Bereichen** und **9 Sektoren**. Klicken Sie auf einen Bereich, um seine Seite zu öffnen.
+> **17358 Links** (15494 eindeutige URLs) in **72 Bereichen** und **9 Sektoren**. Klicken Sie auf einen Bereich, um seine Seite zu öffnen.
 
 [🏠 Startseite](../../../README.de.md) · [🧭 Lernpfade nach Beruf](../trilhas/README.md) · [🤖 KI für alle Bereiche](../ia/README.md)
 
@@ -97,11 +97,11 @@
 
 ## 🔬 Wissenschaft, Gesundheit und Bildung
 
-> Exakte und Biowissenschaften, Gesundheit, Geisteswissenschaften, Sprachen und Lehre. **🔗 2238** · [Sektor öffnen](./ciencia-educacao/README.md)
+> Exakte und Biowissenschaften, Gesundheit, Geisteswissenschaften, Sprachen und Lehre. **🔗 2239** · [Sektor öffnen](./ciencia-educacao/README.md)
 
 | Bereich | Inhalt | 🔗 Links | ⭐ Essentials |
 |---|---|:--:|:--:|
-| [➗ Mathematik und Statistik](./ciencia-educacao/matematica.md) | Von den Grundlagen bis zum Fortgeschrittenen, Statistik, Analysis und lineare Algebra. | 210 | 25 |
+| [➗ Mathematik und Statistik](./ciencia-educacao/matematica.md) | Von den Grundlagen bis zum Fortgeschrittenen, Statistik, Analysis und lineare Algebra. | 211 | 26 |
 | [🔭 Physik und Astronomie](./ciencia-educacao/fisica-astronomia.md) | Physik, Astronomie, Astrophysik und Raumfahrtwissenschaft. | 181 | 25 |
 | [⚗️ Chemie](./ciencia-educacao/quimica.md) | Allgemeine und computergestützte Chemie sowie Laborwerkzeuge. | 210 | 27 |
 | [🧬 Biologie und Bioinformatik](./ciencia-educacao/biologia.md) | Biologie, Genetik, Bioinformatik und Lebenswissenschaften. | 208 | 26 |

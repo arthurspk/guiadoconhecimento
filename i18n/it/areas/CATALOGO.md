@@ -1,6 +1,6 @@
 # 🗂️ Catalogo delle aree
 
-> **17357 link** (15493 URL univoci) in **72 aree** di **9 settori**. Fai clic su un'area per aprire la sua pagina.
+> **17358 link** (15494 URL univoci) in **72 aree** di **9 settori**. Fai clic su un'area per aprire la sua pagina.
 
 [🏠 Home](../../../README.it.md) · [🧭 Percorsi per professione](../trilhas/README.md) · [🤖 IA per tutte le aree](../ia/README.md)
 
@@ -97,11 +97,11 @@
 
 ## 🔬 Scienza, Salute e Istruzione
 
-> Scienze esatte e biologiche, salute, discipline umanistiche, lingue e insegnamento. **🔗 2238** · [Apri il settore](./ciencia-educacao/README.md)
+> Scienze esatte e biologiche, salute, discipline umanistiche, lingue e insegnamento. **🔗 2239** · [Apri il settore](./ciencia-educacao/README.md)
 
 | Area | Cosa copre | 🔗 Link | ⭐ Essenziali |
 |---|---|:--:|:--:|
-| [➗ Matematica e Statistica](./ciencia-educacao/matematica.md) | Dalle basi al livello avanzato, statistica, analisi e algebra lineare. | 210 | 25 |
+| [➗ Matematica e Statistica](./ciencia-educacao/matematica.md) | Dalle basi al livello avanzato, statistica, analisi e algebra lineare. | 211 | 26 |
 | [🔭 Fisica e Astronomia](./ciencia-educacao/fisica-astronomia.md) | Fisica, astronomia, astrofisica e scienza dello spazio. | 181 | 25 |
 | [⚗️ Chimica](./ciencia-educacao/quimica.md) | Chimica generale, computazionale e strumenti da laboratorio. | 210 | 27 |
 | [🧬 Biologia e Bioinformatica](./ciencia-educacao/biologia.md) | Biologia, genetica, bioinformatica e scienze della vita. | 208 | 26 |

@@ -1,6 +1,6 @@
 # 🗂️ Area catalog
 
-> **17357 links** (15493 unique URLs) across **72 areas** in **9 sectors**. Click an area to open its page.
+> **17358 links** (15494 unique URLs) across **72 areas** in **9 sectors**. Click an area to open its page.
 
 [🏠 Home](../../../README.en.md) · [🧭 Learning paths by profession](../trilhas/README.md) · [🤖 AI for every field](../ia/README.md)
 
@@ -97,11 +97,11 @@
 
 ## 🔬 Science, Health, and Education
 
-> Natural and life sciences, health, humanities, languages, and teaching. **🔗 2238** · [Open the sector](./ciencia-educacao/README.md)
+> Natural and life sciences, health, humanities, languages, and teaching. **🔗 2239** · [Open the sector](./ciencia-educacao/README.md)
 
 | Area | What it covers | 🔗 Links | ⭐ Essentials |
 |---|---|:--:|:--:|
-| [➗ Mathematics and Statistics](./ciencia-educacao/matematica.md) | From basic to advanced, statistics, calculus, and linear algebra. | 210 | 25 |
+| [➗ Mathematics and Statistics](./ciencia-educacao/matematica.md) | From basic to advanced, statistics, calculus, and linear algebra. | 211 | 26 |
 | [🔭 Physics and Astronomy](./ciencia-educacao/fisica-astronomia.md) | Physics, astronomy, astrophysics, and space science. | 181 | 25 |
 | [⚗️ Chemistry](./ciencia-educacao/quimica.md) | General and computational chemistry, and lab tools. | 210 | 27 |
 | [🧬 Biology and Bioinformatics](./ciencia-educacao/biologia.md) | Biology, genetics, bioinformatics, and life sciences. | 208 | 26 |

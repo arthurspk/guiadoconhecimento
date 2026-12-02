@@ -1,6 +1,6 @@
 # ➗ Mathématiques et statistiques
 
-> Des bases au niveau avancé, statistiques, analyse et algèbre linéaire. **210 liens** dans ce domaine : 15 essentiels sélectionnés à la main, 40 sur l'intelligence artificielle et 155 rassemblés à partir de 5 listes de référence.
+> Des bases au niveau avancé, statistiques, analyse et algèbre linéaire. **211 liens** dans ce domaine : 15 essentiels sélectionnés à la main, 41 sur l'intelligence artificielle et 155 rassemblés à partir de 5 listes de référence.
 
 [← 🔬 Sciences, santé et éducation](README.md) · [🗂️ Catalogue des domaines](../CATALOGO.md) · [🏠 Accueil](../../../../README.fr.md)
 
@@ -11,7 +11,7 @@
 > Accédez directement à la section qui vous intéresse ; le nombre à côté indique la quantité de liens.
 
 [⭐ Commencez ici](#-commencez-ici) <sub>15</sub> <br>
-[🤖 L'IA pour Mathématiques et statistiques](#-lia-pour-mathématiques-et-statistiques) <sub>40</sub> <br>
+[🤖 L'IA pour Mathématiques et statistiques](#-lia-pour-mathématiques-et-statistiques) <sub>41</sub> <br>
 [🟢 Algèbre linéaire](#-algèbre-linéaire) <sub>12</sub> <br>
 [🟠 AP ou Collège Calculus BC](#-ap-ou-collège-calculus-bc) <sub>7</sub> <br>
 [🟢 Calcul multivariable](#-calcul-multivariable) <sub>7</sub> <br>
@@ -52,6 +52,7 @@
 
 - [Lean Copilot](https://github.com/lean-dojo/LeanCopilot) - Il intègre les LLM à l'assistant de preuve Lean pour suggérer des tactiques, des locaux et rechercher automatiquement des preuves; open source.
 - [LeanDojo (Caltech)](https://leandojo.org/) - Portail Caltech Group avec LeanDojo, LeanAgent, LeanCopilot et les tests officiels assistés par l'IA; libre et ouvert.
+- [TheoremOS Practice](https://app.theoremos.top/practice.html?lang=en) - Demonstração interativa gratuita para acompanhar uma tentativa de prova em Lean 4, ler o diagnóstico e conferir a correção.
 - [Aristotle (Harmonic)](https://aristotle.harmonic.fun/) - Agent d'IA qui génère des preuves et des formalisations en Lean à partir de déclarations en langage naturel, avec vérification automatique.
 - [Wolfram AI Assistant](https://www.wolfram.com/notebook-assistant-llm-kit/) - Assistant avec LLM au sein de Mathematica/Wolfram/One qui convertit le langage naturel en code Wolfram; payé (inclus dans les abonnements).
 - [Mathpix](https://mathpix.com/) - OCR avec AI qui convertit les formules en images et PDF en LaTeX, Markdown et DOCX; a des plans d'essai gratuits et payés.

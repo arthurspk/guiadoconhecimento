@@ -1,6 +1,6 @@
 # ➗ 数学与统计
 
-> 从基础到进阶、统计学、微积分和线性代数。 本领域共有 **210 个链接**：其中 15 个为精选，40 个与人工智能相关，另有 155 个汇集自 5 份精选列表。
+> 从基础到进阶、统计学、微积分和线性代数。 本领域共有 **211 个链接**：其中 15 个为精选，41 个与人工智能相关，另有 155 个汇集自 5 份精选列表。
 
 [← 🔬 科学、健康与教育](README.md) · [🗂️ 领域目录](../CATALOGO.md) · [🏠 首页](../../../../README.zh.md)
 
@@ -11,7 +11,7 @@
 > 直接跳转到你感兴趣的章节；旁边的数字是链接数量。
 
 [⭐ 从这里开始](#-从这里开始) <sub>15</sub> <br>
-[🤖 数学与统计 中的 AI](#-数学与统计-中的-ai) <sub>40</sub> <br>
+[🤖 数学与统计 中的 AI](#-数学与统计-中的-ai) <sub>41</sub> <br>
 [🟢 线性代数](#-线性代数) <sub>12</sub> <br>
 [🟠 AP或学院计算 BC](#-ap或学院计算-bc) <sub>7</sub> <br>
 [🟢 多变量计算](#-多变量计算) <sub>7</sub> <br>
@@ -52,6 +52,7 @@
 
 - [Lean Copilot](https://github.com/lean-dojo/LeanCopilot) - 它将LLMs整合到Lean证据助理中,以自动建议战术,场地和寻找证据;开源.
 - [LeanDojo (Caltech)](https://leandojo.org/) - 加州理工集团门户网站有"精度","精度","精度驾驶员"和IA辅助的正式测试基准;免费开放.
+- [TheoremOS Practice](https://app.theoremos.top/practice.html?lang=en) - Demonstração interativa gratuita para acompanhar uma tentativa de prova em Lean 4, ler o diagnóstico e conferir a correção.
 - [Aristotle (Harmonic)](https://aristotle.harmonic.fun/) - AI代理,通过自然语言的语音生成利恩语中的证据和形式化,并进行机器验证.
 - [Wolfram AI Assistant](https://www.wolfram.com/notebook-assistant-llm-kit/) - 在Mathematica/Wolfram/One内具有LLM的助理,将自然语言转换为Wolfram代码;支付(包括在订阅中).
 - [Mathpix](https://mathpix.com/) - 与AI一起将公式转换成图像的OCR和PDF转换为LaTeX,Markdown和DOCX;具有免费试运行和付费计划.

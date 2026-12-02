@@ -1,6 +1,6 @@
 # ➗ 수학과 통계
 
-> 기초부터 고급까지, 통계, 미적분, 선형대수. 이 영역에는 **210개 링크**가 있습니다. 엄선한 필수 링크 15개, 인공지능 링크 40개, 그리고 큐레이션된 목록 5곳에서 모은 155개입니다.
+> 기초부터 고급까지, 통계, 미적분, 선형대수. 이 영역에는 **211개 링크**가 있습니다. 엄선한 필수 링크 15개, 인공지능 링크 41개, 그리고 큐레이션된 목록 5곳에서 모은 155개입니다.
 
 [← 🔬 과학, 보건, 교육](README.md) · [🗂️ 영역 카탈로그](../CATALOGO.md) · [🏠 홈](../../../../README.ko.md)
 
@@ -11,7 +11,7 @@
 > 필요한 섹션으로 바로 이동하세요. 옆의 숫자는 링크 수입니다.
 
 [⭐ 여기서 시작하세요](#-여기서-시작하세요) <sub>15</sub> <br>
-[🤖 수학과 통계를 위한 AI](#-수학과-통계를-위한-ai) <sub>40</sub> <br>
+[🤖 수학과 통계를 위한 AI](#-수학과-통계를-위한-ai) <sub>41</sub> <br>
 [🟢 선형 Algebra](#-선형-algebra) <sub>12</sub> <br>
 [🟠 AP 또는 대학 학계 BC](#-ap-또는-대학-학계-bc) <sub>7</sub> <br>
 [🟢 Multivariable 칼로리](#-multivariable-칼로리) <sub>7</sub> <br>
@@ -52,6 +52,7 @@
 
 - [Lean Copilot](https://github.com/lean-dojo/LeanCopilot) - 그것은 LLMs를 Lean 증거 조수에 통합하여 전술, 건물 및 수색을 자동적으로 제안합니다; 오픈 소스.
 - [LeanDojo (Caltech)](https://leandojo.org/) - LeanDojo, LeanAgent, LeanCopilot 및 IA 보조 공식 테스트 벤치 마크가있는 Caltech 그룹 포털; 무료 개방.
+- [TheoremOS Practice](https://app.theoremos.top/practice.html?lang=en) - Demonstração interativa gratuita para acompanhar uma tentativa de prova em Lean 4, ler o diagnóstico e conferir a correção.
 - [Aristotle (Harmonic)](https://aristotle.harmonic.fun/) - 자연적인 언어에서 종래의 증거와 형식화를 생성하는 AI 대리인은, 기계 검증과 더불어.
 - [Wolfram AI Assistant](https://www.wolfram.com/notebook-assistant-llm-kit/) - Mathematica/Wolfram/One 내에서 LLM을 가진 조교는 Wolfram 코드로 자연 언어를 변환합니다; 유료 (여기 구독 포함).
 - [Mathpix](https://mathpix.com/) - OCR with AI는 LaTeX, Markdown 및 DOCX에 대한 이미지와 PDF로 공식을 변환합니다. 무료 평가판과 유료 플랜이 있습니다.

@@ -1,6 +1,6 @@
 # 🤖 KI für alle Bereiche
 
-> Künstliche Intelligenz hat die Arbeit in fast jedem Beruf bereits verändert. Dieser Guide enthält **2465 KI-Links**, davon **734 handverlesene Essentials**, verteilt auf die Bereiche: Jede Bereichsseite hat einen KI-Abschnitt mit Tools, Skills, MCPs, Kursen, Prompt-Leitfäden und Seiten zum verantwortungsvollen Einsatz für den jeweiligen Beruf.
+> Künstliche Intelligenz hat die Arbeit in fast jedem Beruf bereits verändert. Dieser Guide enthält **2466 KI-Links**, davon **735 handverlesene Essentials**, verteilt auf die Bereiche: Jede Bereichsseite hat einen KI-Abschnitt mit Tools, Skills, MCPs, Kursen, Prompt-Leitfäden und Seiten zum verantwortungsvollen Einsatz für den jeweiligen Beruf.
 
 [🏠 Startseite](../../../README.de.md) · [🗂️ Katalog der Bereiche](../areas/CATALOGO.md) · [🧠 KI-Repositories nach Beruf](profissoes/README.md) · [📖 KI verantwortungsvoll nutzen](../../../docs/09-ia-em-todas-as-areas.md)
 
@@ -437,7 +437,7 @@ Zum Vertiefen: [✨ Generative KI und LLMs](../areas/dados-ia/ia-generativa.md) 
 
 | Bereich | 🤖 KI-Links | Zum Abschnitt |
 |---|:--:|---|
-| ➗ Mathematik und Statistik | 40 | [🤖 KI für Mathematik und Statistik](../areas/ciencia-educacao/matematica.md#-ki-für-mathematik-und-statistik) |
+| ➗ Mathematik und Statistik | 41 | [🤖 KI für Mathematik und Statistik](../areas/ciencia-educacao/matematica.md#-ki-für-mathematik-und-statistik) |
 | 🔭 Physik und Astronomie | 11 | [🤖 KI für Physik und Astronomie](../areas/ciencia-educacao/fisica-astronomia.md#-ki-für-physik-und-astronomie) |
 | ⚗️ Chemie | 40 | [🤖 KI für Chemie](../areas/ciencia-educacao/quimica.md#-ki-für-chemie) |
 | 🧬 Biologie und Bioinformatik | 38 | [🤖 KI für Biologie und Bioinformatik](../areas/ciencia-educacao/biologia.md#-ki-für-biologie-und-bioinformatik) |
@@ -455,7 +455,7 @@ Zum Vertiefen: [✨ Generative KI und LLMs](../areas/dados-ia/ia-generativa.md) 
 
 - [Lean Copilot](https://github.com/lean-dojo/LeanCopilot) - Es integriert LLMs in den Lean Evidenzassistenten, um Taktiken, Räumlichkeiten und die Suche nach Beweisen automatisch vorzuschlagen; Open Source.
 - [LeanDojo (Caltech)](https://leandojo.org/) - Caltech Group Portal mit LeanDojo, LeanAgent, LeanCopilot und IA-unterstützten formalen Testbenchmarks; kostenlos und offen.
-- [Aristotle (Harmonic)](https://aristotle.harmonic.fun/) - KI-Agent, der Beweise und Formalisierungen in Lean aus Äußerungen in natürlicher Sprache mit maschineller Verifizierung generiert.
+- [TheoremOS Practice](https://app.theoremos.top/practice.html?lang=en) - Demonstração interativa gratuita para acompanhar uma tentativa de prova em Lean 4, ler o diagnóstico e conferir a correção.
 
 **🔭 Physik und Astronomie**
 

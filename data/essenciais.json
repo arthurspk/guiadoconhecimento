@@ -15660,6 +15660,16 @@
   "ia": true
  },
  {
+  "nome": "TheoremOS Practice",
+  "url": "https://app.theoremos.top/practice.html?lang=en",
+  "descricao": "Demonstração interativa gratuita para acompanhar uma tentativa de prova em Lean 4, ler o diagnóstico e conferir a correção.",
+  "tipo": "ferramenta",
+  "idioma": "en",
+  "gratuito": true,
+  "area": "matematica",
+  "ia": true
+ },
+ {
   "nome": "Aristotle (Harmonic)",
   "url": "https://aristotle.harmonic.fun/",
   "descricao": "Agente de IA que gera provas e formalizações em Lean a partir de enunciados em linguagem natural, com verificação por máquina.",

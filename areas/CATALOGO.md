@@ -1,6 +1,6 @@
 # 🗂️ Catálogo de áreas
 
-> **17357 links** (15493 URLs únicas) em **72 áreas** de **9 setores**. Clique numa área para abrir a página dela.
+> **17358 links** (15494 URLs únicas) em **72 áreas** de **9 setores**. Clique numa área para abrir a página dela.
 
 [🏠 Início](../README.md) · [🧭 Trilhas por profissão](../trilhas/README.md) · [🤖 IA para todas as áreas](../ia/README.md)
 
@@ -97,11 +97,11 @@
 
 ## 🔬 Ciência, Saúde e Educação
 
-> Ciências exatas e biológicas, saúde, humanidades, idiomas e ensino. **🔗 2238** · [Abrir o setor](./ciencia-educacao/README.md)
+> Ciências exatas e biológicas, saúde, humanidades, idiomas e ensino. **🔗 2239** · [Abrir o setor](./ciencia-educacao/README.md)
 
 | Área | O que cobre | 🔗 Links | ⭐ Essenciais |
 |---|---|:--:|:--:|
-| [➗ Matemática e Estatística](./ciencia-educacao/matematica.md) | Do básico ao avançado, estatística, cálculo e álgebra linear. | 210 | 25 |
+| [➗ Matemática e Estatística](./ciencia-educacao/matematica.md) | Do básico ao avançado, estatística, cálculo e álgebra linear. | 211 | 26 |
 | [🔭 Física e Astronomia](./ciencia-educacao/fisica-astronomia.md) | Física, astronomia, astrofísica e ciência espacial. | 181 | 25 |
 | [⚗️ Química](./ciencia-educacao/quimica.md) | Química geral, computacional e ferramentas de laboratório. | 210 | 27 |
 | [🧬 Biologia e Bioinformática](./ciencia-educacao/biologia.md) | Biologia, genética, bioinformática e ciências da vida. | 208 | 26 |

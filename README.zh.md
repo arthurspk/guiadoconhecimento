@@ -6,7 +6,7 @@
 
 ## 🎯 项目宗旨
 
-> **Guia do Conhecimento** 是一份开放、免费的知识地图：**55357 个链接**，组织为 **9 个行业**、**72 个领域**和 **38 个职业**，让**任何人**都能找到自己领域中最好的网站、课程、工具、仓库、awesome 列表、社区和实用程序：开发、数据、安全、设计、视频剪辑、电影、摄影、音乐、营销、付费流量、销售、金融、法律、健康、科学、教育、语言等。每个领域都从**精选链接**开始，包含一个**面向该职业的人工智能应用**章节，随后是社区中最佳精选列表的链接。每个职业还配有 **1000 个 AI 仓库**。每个链接都有说明，整个指南提供 **12 种语言**版本。
+> **Guia do Conhecimento** 是一份开放、免费的知识地图：**55358 个链接**，组织为 **9 个行业**、**72 个领域**和 **38 个职业**，让**任何人**都能找到自己领域中最好的网站、课程、工具、仓库、awesome 列表、社区和实用程序：开发、数据、安全、设计、视频剪辑、电影、摄影、音乐、营销、付费流量、销售、金融、法律、健康、科学、教育、语言等。每个领域都从**精选链接**开始，包含一个**面向该职业的人工智能应用**章节，随后是社区中最佳精选列表的链接。每个职业还配有 **1000 个 AI 仓库**。每个链接都有说明，整个指南提供 **12 种语言**版本。
 
 - 🗂️ [领域目录](i18n/zh/areas/CATALOGO.md): 全部 72 个领域，按行业划分，并附链接数量。
 - 🧭 [职业学习路径](i18n/zh/trilhas/README.md): 38 条学习路径，从前端开发者到 filmmaker，从流量投放运营到教师。
@@ -134,7 +134,7 @@
   - [👥 人力资源与人才管理](i18n/zh/areas/negocios/rh-pessoas.md) — 招聘、企业文化、入职引导、薪酬和领导力。
   - [⚖️ 法律](i18n/zh/areas/negocios/juridico.md) — 法规、数字法律、合同和 lawtech。
   - [🛟 客服与 Customer Success](i18n/zh/areas/negocios/atendimento-suporte.md) — 支持、客户成功、help desk 和知识库。
-- [🔬 **科学、健康与教育**](i18n/zh/areas/ciencia-educacao/README.md) — 🔗 2238
+- [🔬 **科学、健康与教育**](i18n/zh/areas/ciencia-educacao/README.md) — 🔗 2239
   - [➗ 数学与统计](i18n/zh/areas/ciencia-educacao/matematica.md) — 从基础到进阶、统计学、微积分和线性代数。
   - [🔭 物理与天文](i18n/zh/areas/ciencia-educacao/fisica-astronomia.md) — 物理、天文学、天体物理和空间科学。
   - [⚗️ 化学](i18n/zh/areas/ciencia-educacao/quimica.md) — 普通化学、计算化学和实验室工具。
@@ -208,7 +208,7 @@
 
 ## 🤖 各领域的 AI
 
-> 每个领域页面都有一个 AI 章节：共 2465 个 AI 链接，其中 734 个为精选。包括职业专属工具、面向智能体的 skills、插件和 MCP、免费课程、提示词指南、监管与负责任使用。
+> 每个领域页面都有一个 AI 章节：共 2466 个 AI 链接，其中 735 个为精选。包括职业专属工具、面向智能体的 skills、插件和 MCP、免费课程、提示词指南、监管与负责任使用。
 
 - [🤖 **各领域的 AI**](i18n/zh/ia/README.md): 各领域的 AI 章节，按行业划分，集中在一处。
 - 💡 示例： [视频剪辑](i18n/zh/areas/criacao/edicao-de-video.md#-视频剪辑-中的-ai) · [付费流量](i18n/zh/areas/marketing-vendas/trafego-pago.md#-付费流量-中的-ai) · [法律](i18n/zh/areas/negocios/juridico.md#-法律-中的-ai) · [医学与健康](i18n/zh/areas/ciencia-educacao/saude.md#-医学与健康-中的-ai) · [教育与教学](i18n/zh/areas/ciencia-educacao/educacao.md#-教育与教学-中的-ai) · [QA 与测试](i18n/zh/areas/tecnologia/qa-testes.md#-qa-与测试-中的-ai) · [会计与税务](i18n/zh/areas/negocios/contabilidade.md#-会计与税务-中的-ai) · [UI/UX 设计](i18n/zh/areas/criacao/design-ui-ux.md#-uiux-设计-中的-ai).
@@ -262,15 +262,15 @@
 
 | 指标 | 数值 |
 |---|---|
-| 🔗 领域目录中的链接 | 17357 |
-| 🧬 目录中不重复的 URL | 15493 |
+| 🔗 领域目录中的链接 | 17358 |
+| 🧬 目录中不重复的 URL | 15494 |
 | 🗂️ 行业 / 领域 | 9 / 72 |
-| ⭐ 精选链接 | 1998 |
-| 🤖 各领域中的 AI 链接 | 2465 |
+| ⭐ 精选链接 | 1999 |
+| 🤖 各领域中的 AI 链接 | 2466 |
 | 🧠 按职业划分的 AI 仓库（不重复） | 38000 (26307) |
 | 📋 用作来源的精选列表 | 397 |
 | 🌍 指南语言数 | 12 |
-| 🧾 按类型 | 🌐 网站 8638 · 📦 仓库 6084 · 🛠️ 工具 661 · 📖 文档 616 · 🎓 课程 281 · 📋 awesome 列表 224 · 👥 社区 183 · 🎬 视频 174 · 📚 书籍 150 · 📱 应用 137 · 📺 频道 118 · 📄 学术论文 91 |
+| 🧾 按类型 | 🌐 网站 8638 · 📦 仓库 6084 · 🛠️ 工具 662 · 📖 文档 616 · 🎓 课程 281 · 📋 awesome 列表 224 · 👥 社区 183 · 🎬 视频 174 · 📚 书籍 150 · 📱 应用 137 · 📺 频道 118 · 📄 学术论文 91 |
 
 | 行业 | 涵盖内容 | 领域 | 🔗 链接 |
 |---|---|:--:|:--:|
@@ -280,7 +280,7 @@
 | [🎬 设计与创作](i18n/zh/areas/criacao/README.md) | 设计、视频、电影、影音素材、摄影、动画、音频和写作。 | 9 | 1895 |
 | [📈 营销与销售](i18n/zh/areas/marketing-vendas/README.md) | 数字营销、付费流量、SEO、社交媒体、销售和电商。 | 6 | 1170 |
 | [💼 商业与管理](i18n/zh/areas/negocios/README.md) | 创业、产品、项目、财务、人力和法务。 | 8 | 1622 |
-| [🔬 科学、健康与教育](i18n/zh/areas/ciencia-educacao/README.md) | 自然科学与生命科学、健康、人文、语言和教学。 | 11 | 2238 |
+| [🔬 科学、健康与教育](i18n/zh/areas/ciencia-educacao/README.md) | 自然科学与生命科学、健康、人文、语言和教学。 | 11 | 2239 |
 | [🧭 职业发展与效率](i18n/zh/areas/carreira/README.md) | 职位、远程工作、自由职业、效率、社区和无障碍。 | 5 | 997 |
 | [🧰 工具与实用程序](i18n/zh/areas/ferramentas/README.md) | 在线工具、各系统应用、自托管、API 和免费资源。 | 9 | 2373 |
 

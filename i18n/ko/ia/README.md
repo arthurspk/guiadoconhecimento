@@ -1,6 +1,6 @@
 # 🤖 모든 영역을 위한 AI
 
-> 인공지능은 이미 거의 모든 직업의 일하는 방식을 바꾸었습니다. 이 가이드에는 **AI 링크 2465개**가 있으며, 그중 **엄선한 필수 링크가 734개**입니다. 이 링크들은 영역별로 나뉘어 있고, 각 영역 페이지에는 해당 직업의 도구, skills, MCP, 강좌, 프롬프트 가이드, 책임 있는 활용 페이지를 담은 AI 섹션이 있습니다.
+> 인공지능은 이미 거의 모든 직업의 일하는 방식을 바꾸었습니다. 이 가이드에는 **AI 링크 2466개**가 있으며, 그중 **엄선한 필수 링크가 735개**입니다. 이 링크들은 영역별로 나뉘어 있고, 각 영역 페이지에는 해당 직업의 도구, skills, MCP, 강좌, 프롬프트 가이드, 책임 있는 활용 페이지를 담은 AI 섹션이 있습니다.
 
 [🏠 홈](../../../README.ko.md) · [🗂️ 영역 카탈로그](../areas/CATALOGO.md) · [🧠 직업별 AI 저장소](profissoes/README.md) · [📖 AI를 책임감 있게 사용하는 방법](../../../docs/09-ia-em-todas-as-areas.md)
 
@@ -437,7 +437,7 @@
 
 | 영역 | 🤖 AI 링크 | 섹션 보기 |
 |---|:--:|---|
-| ➗ 수학과 통계 | 40 | [🤖 수학과 통계를 위한 AI](../areas/ciencia-educacao/matematica.md#-수학과-통계를-위한-ai) |
+| ➗ 수학과 통계 | 41 | [🤖 수학과 통계를 위한 AI](../areas/ciencia-educacao/matematica.md#-수학과-통계를-위한-ai) |
 | 🔭 물리학과 천문학 | 11 | [🤖 물리학과 천문학를 위한 AI](../areas/ciencia-educacao/fisica-astronomia.md#-물리학과-천문학를-위한-ai) |
 | ⚗️ 화학 | 40 | [🤖 화학를 위한 AI](../areas/ciencia-educacao/quimica.md#-화학를-위한-ai) |
 | 🧬 생물학과 생물정보학 | 38 | [🤖 생물학과 생물정보학를 위한 AI](../areas/ciencia-educacao/biologia.md#-생물학과-생물정보학를-위한-ai) |
@@ -455,7 +455,7 @@
 
 - [Lean Copilot](https://github.com/lean-dojo/LeanCopilot) - 그것은 LLMs를 Lean 증거 조수에 통합하여 전술, 건물 및 수색을 자동적으로 제안합니다; 오픈 소스.
 - [LeanDojo (Caltech)](https://leandojo.org/) - LeanDojo, LeanAgent, LeanCopilot 및 IA 보조 공식 테스트 벤치 마크가있는 Caltech 그룹 포털; 무료 개방.
-- [Aristotle (Harmonic)](https://aristotle.harmonic.fun/) - 자연적인 언어에서 종래의 증거와 형식화를 생성하는 AI 대리인은, 기계 검증과 더불어.
+- [TheoremOS Practice](https://app.theoremos.top/practice.html?lang=en) - Demonstração interativa gratuita para acompanhar uma tentativa de prova em Lean 4, ler o diagnóstico e conferir a correção.
 
 **🔭 물리학과 천문학**
 

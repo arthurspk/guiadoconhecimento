@@ -1,6 +1,6 @@
 # ➗ الرياضيات والإحصاء
 
-> من الأساسيات إلى المستوى المتقدم، والإحصاء والتفاضل والتكامل والجبر الخطي. **210 رابطًا** في هذا المجال: 15 من الروابط الأساسية المنتقاة بعناية، و40 عن الذكاء الاصطناعي، و155 جُمعت من 5 قائمة منتقاة.
+> من الأساسيات إلى المستوى المتقدم، والإحصاء والتفاضل والتكامل والجبر الخطي. **211 رابطًا** في هذا المجال: 15 من الروابط الأساسية المنتقاة بعناية، و41 عن الذكاء الاصطناعي، و155 جُمعت من 5 قائمة منتقاة.
 
 [← 🔬 العلوم والصحة والتعليم](README.md) · [🗂️ فهرس المجالات](../CATALOGO.md) · [🏠 الرئيسية](../../../../README.ar.md)
 
@@ -11,7 +11,7 @@
 > انتقل مباشرة إلى القسم الذي يهمك؛ والرقم بجانب كل قسم هو عدد الروابط فيه.
 
 [⭐ ابدأ من هنا](#-ابدأ-من-هنا) <sub>15</sub> <br>
-[🤖 الذكاء الاصطناعي في الرياضيات والإحصاء](#-الذكاء-الاصطناعي-في-الرياضيات-والإحصاء) <sub>40</sub> <br>
+[🤖 الذكاء الاصطناعي في الرياضيات والإحصاء](#-الذكاء-الاصطناعي-في-الرياضيات-والإحصاء) <sub>41</sub> <br>
 [🟢 Linear Algebra](#-linear-algebra) <sub>12</sub> <br>
 [🟠 AP or College Calculus BC](#-ap-or-college-calculus-bc) <sub>7</sub> <br>
 [🟢 الحاسبات المتعددة الأغراض](#-الحاسبات-المتعددة-الأغراض) <sub>7</sub> <br>
@@ -52,6 +52,7 @@
 
 - [Lean Copilot](https://github.com/lean-dojo/LeanCopilot) - It integrates LLMs to the Lean evidence Assistant to suggest tactics, premises and search for proof automatically; open source.
 - [LeanDojo (Caltech)](https://leandojo.org/) - Caltech Group Portal with LeanDojo, LeanAgent, LeanCopilot and IA-assisted formal test benchmarks; free and open.
+- [TheoremOS Practice](https://app.theoremos.top/practice.html?lang=en) - Demonstração interativa gratuita para acompanhar uma tentativa de prova em Lean 4, ler o diagnóstico e conferir a correção.
 - [Aristotle (Harmonic)](https://aristotle.harmonic.fun/) - AI agent that generates evidence and formalizations in Lean from utterances in natural language, with machine verification.
 - [Wolfram AI Assistant](https://www.wolfram.com/notebook-assistant-llm-kit/) - مساعد في إدارة الشؤون القانونية داخل الرياضيات/الفولفران/واحدة الذي يحول اللغة الطبيعية إلى رمز وولفرام؛ مدفوع الأجر (بما يشمل الاشتراكات).
 - [Mathpix](https://mathpix.com/) - OCR with AI that converts formulas into images and PDFs to LaTeX, Markdown and DOCX; has free trial and paid plans.

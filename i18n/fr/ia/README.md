@@ -1,6 +1,6 @@
 # 🤖 L'IA pour tous les domaines
 
-> L'intelligence artificielle a déjà transformé le travail dans presque tous les métiers. Ce guide compte **2465 liens sur l'IA**, dont **734 essentiels sélectionnés à la main**, répartis dans les domaines : chaque page de domaine a une section IA avec des outils, des skills, des MCP, des cours, des guides de prompts et des pages sur l'usage responsable pour le métier concerné.
+> L'intelligence artificielle a déjà transformé le travail dans presque tous les métiers. Ce guide compte **2466 liens sur l'IA**, dont **735 essentiels sélectionnés à la main**, répartis dans les domaines : chaque page de domaine a une section IA avec des outils, des skills, des MCP, des cours, des guides de prompts et des pages sur l'usage responsable pour le métier concerné.
 
 [🏠 Accueil](../../../README.fr.md) · [🗂️ Catalogue des domaines](../areas/CATALOGO.md) · [🧠 Dépôts d'IA par métier](profissoes/README.md) · [📖 Comment utiliser l'IA de façon responsable](../../../docs/09-ia-em-todas-as-areas.md)
 
@@ -437,7 +437,7 @@ Pour aller plus loin : [✨ IA générative et LLM](../areas/dados-ia/ia-generat
 
 | Domaine | 🤖 Liens IA | Voir la section |
 |---|:--:|---|
-| ➗ Mathématiques et statistiques | 40 | [🤖 L'IA pour Mathématiques et statistiques](../areas/ciencia-educacao/matematica.md#-lia-pour-mathématiques-et-statistiques) |
+| ➗ Mathématiques et statistiques | 41 | [🤖 L'IA pour Mathématiques et statistiques](../areas/ciencia-educacao/matematica.md#-lia-pour-mathématiques-et-statistiques) |
 | 🔭 Physique et astronomie | 11 | [🤖 L'IA pour Physique et astronomie](../areas/ciencia-educacao/fisica-astronomia.md#-lia-pour-physique-et-astronomie) |
 | ⚗️ Chimie | 40 | [🤖 L'IA pour Chimie](../areas/ciencia-educacao/quimica.md#-lia-pour-chimie) |
 | 🧬 Biologie et bio-informatique | 38 | [🤖 L'IA pour Biologie et bio-informatique](../areas/ciencia-educacao/biologia.md#-lia-pour-biologie-et-bio-informatique) |
@@ -455,7 +455,7 @@ Pour aller plus loin : [✨ IA générative et LLM](../areas/dados-ia/ia-generat
 
 - [Lean Copilot](https://github.com/lean-dojo/LeanCopilot) - Il intègre les LLM à l'assistant de preuve Lean pour suggérer des tactiques, des locaux et rechercher automatiquement des preuves; open source.
 - [LeanDojo (Caltech)](https://leandojo.org/) - Portail Caltech Group avec LeanDojo, LeanAgent, LeanCopilot et les tests officiels assistés par l'IA; libre et ouvert.
-- [Aristotle (Harmonic)](https://aristotle.harmonic.fun/) - Agent d'IA qui génère des preuves et des formalisations en Lean à partir de déclarations en langage naturel, avec vérification automatique.
+- [TheoremOS Practice](https://app.theoremos.top/practice.html?lang=en) - Demonstração interativa gratuita para acompanhar uma tentativa de prova em Lean 4, ler o diagnóstico e conferir a correção.
 
 **🔭 Physique et astronomie**
 

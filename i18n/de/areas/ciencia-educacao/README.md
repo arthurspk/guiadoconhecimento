@@ -8,7 +8,7 @@
 
 | Bereich | Inhalt | 🔗 Links | ⭐ Essentials |
 |---|---|:--:|:--:|
-| [➗ **Mathematik und Statistik**](./matematica.md) | Von den Grundlagen bis zum Fortgeschrittenen, Statistik, Analysis und lineare Algebra. | 210 | 25 |
+| [➗ **Mathematik und Statistik**](./matematica.md) | Von den Grundlagen bis zum Fortgeschrittenen, Statistik, Analysis und lineare Algebra. | 211 | 26 |
 | [🔭 **Physik und Astronomie**](./fisica-astronomia.md) | Physik, Astronomie, Astrophysik und Raumfahrtwissenschaft. | 181 | 25 |
 | [⚗️ **Chemie**](./quimica.md) | Allgemeine und computergestützte Chemie sowie Laborwerkzeuge. | 210 | 27 |
 | [🧬 **Biologie und Bioinformatik**](./biologia.md) | Biologie, Genetik, Bioinformatik und Lebenswissenschaften. | 208 | 26 |
@@ -32,7 +32,7 @@
 - [IMPA](https://impa.br/) - Institut für Reine und Angewandte Mathematik, Referenz in der Forschung und Post-Graduation in Mathematik in Brasilien. <sub>🇧🇷 pt-BR</sub>
 - [Matemática Multimídia (Unicamp)](https://m3.ime.unicamp.br/) - Videos, Audios, Software und mathematische Experimente für die von Unicamp produzierte High School. <sub>🇧🇷 pt-BR</sub>
 
-→ [Alle 210 Links zu Mathematik und Statistik ansehen](./matematica.md)
+→ [Alle 211 Links zu Mathematik und Statistik ansehen](./matematica.md)
 
 ### 🔭 Physik und Astronomie
 

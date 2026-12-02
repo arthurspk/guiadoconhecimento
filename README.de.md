@@ -6,7 +6,7 @@
 
 ## 🎯 Das Konzept
 
-> Der **Guia do Conhecimento** ist eine offene, kostenlose Wissenslandkarte: **55357 Links**, geordnet in **9 Sektoren**, **72 Bereiche** und **38 Berufe**, damit **jeder** die besten Websites, Kurse, Tools, Repositories, Awesome-Listen, Communities und Hilfsmittel für das eigene Fachgebiet findet: Entwicklung, Daten, Sicherheit, Design, Videoschnitt, Film, Fotografie, Musik, Marketing, bezahlter Traffic, Vertrieb, Finanzen, Recht, Gesundheit, Wissenschaft, Bildung, Sprachen und vieles mehr. Jeder Bereich beginnt mit **handverlesenen Essentials**, enthält einen Abschnitt zu **künstlicher Intelligenz, angewandt auf diesen Beruf**, und folgt mit den Links der besten kuratierten Listen der Community. Jeder Beruf hat zudem **1000 KI-Repositories**. Jeder Link hat eine Beschreibung, und der gesamte Guide ist in **12 Sprachen** verfügbar.
+> Der **Guia do Conhecimento** ist eine offene, kostenlose Wissenslandkarte: **55358 Links**, geordnet in **9 Sektoren**, **72 Bereiche** und **38 Berufe**, damit **jeder** die besten Websites, Kurse, Tools, Repositories, Awesome-Listen, Communities und Hilfsmittel für das eigene Fachgebiet findet: Entwicklung, Daten, Sicherheit, Design, Videoschnitt, Film, Fotografie, Musik, Marketing, bezahlter Traffic, Vertrieb, Finanzen, Recht, Gesundheit, Wissenschaft, Bildung, Sprachen und vieles mehr. Jeder Bereich beginnt mit **handverlesenen Essentials**, enthält einen Abschnitt zu **künstlicher Intelligenz, angewandt auf diesen Beruf**, und folgt mit den Links der besten kuratierten Listen der Community. Jeder Beruf hat zudem **1000 KI-Repositories**. Jeder Link hat eine Beschreibung, und der gesamte Guide ist in **12 Sprachen** verfügbar.
 
 - 🗂️ [Katalog der Bereiche](i18n/de/areas/CATALOGO.md): alle 72 Bereiche, nach Sektor, mit Linkzahl.
 - 🧭 [Lernpfade nach Beruf](i18n/de/trilhas/README.md): 38 Lernpfade, vom Front-end-Entwickler bis zum Filmmaker, vom Traffic-Manager bis zur Lehrkraft.
@@ -134,7 +134,7 @@
   - [👥 HR und Personalmanagement](i18n/de/areas/negocios/rh-pessoas.md) — Recruiting, Kultur, Onboarding, Vergütung und Führung.
   - [⚖️ Recht und Rechtswissenschaft](i18n/de/areas/negocios/juridico.md) — Gesetzgebung, Digitalrecht, Verträge und Legal Tech.
   - [🛟 Kundenservice und Customer Success](i18n/de/areas/negocios/atendimento-suporte.md) — Support, Customer Success, Helpdesk und Wissensdatenbank.
-- [🔬 **Wissenschaft, Gesundheit und Bildung**](i18n/de/areas/ciencia-educacao/README.md) — 🔗 2238
+- [🔬 **Wissenschaft, Gesundheit und Bildung**](i18n/de/areas/ciencia-educacao/README.md) — 🔗 2239
   - [➗ Mathematik und Statistik](i18n/de/areas/ciencia-educacao/matematica.md) — Von den Grundlagen bis zum Fortgeschrittenen, Statistik, Analysis und lineare Algebra.
   - [🔭 Physik und Astronomie](i18n/de/areas/ciencia-educacao/fisica-astronomia.md) — Physik, Astronomie, Astrophysik und Raumfahrtwissenschaft.
   - [⚗️ Chemie](i18n/de/areas/ciencia-educacao/quimica.md) — Allgemeine und computergestützte Chemie sowie Laborwerkzeuge.
@@ -208,7 +208,7 @@
 
 ## 🤖 KI in allen Bereichen
 
-> Jede Bereichsseite hat einen KI-Abschnitt: insgesamt 2465 KI-Links, davon 734 handverlesene Essentials. Berufsspezifische Tools, Skills, Plugins und MCPs für Agenten, kostenlose Kurse, Prompt-Leitfäden, Regulierung und verantwortungsvoller Einsatz.
+> Jede Bereichsseite hat einen KI-Abschnitt: insgesamt 2466 KI-Links, davon 735 handverlesene Essentials. Berufsspezifische Tools, Skills, Plugins und MCPs für Agenten, kostenlose Kurse, Prompt-Leitfäden, Regulierung und verantwortungsvoller Einsatz.
 
 - [🤖 **KI für alle Bereiche**](i18n/de/ia/README.md): der KI-Abschnitt jedes Bereichs, nach Sektor, an einem Ort.
 - 💡 Beispiele: [Videoschnitt](i18n/de/areas/criacao/edicao-de-video.md#-ki-für-videoschnitt) · [Bezahlter Traffic](i18n/de/areas/marketing-vendas/trafego-pago.md#-ki-für-bezahlter-traffic) · [Recht und Rechtswissenschaft](i18n/de/areas/negocios/juridico.md#-ki-für-recht-und-rechtswissenschaft) · [Medizin und Gesundheit](i18n/de/areas/ciencia-educacao/saude.md#-ki-für-medizin-und-gesundheit) · [Bildung und Lehre](i18n/de/areas/ciencia-educacao/educacao.md#-ki-für-bildung-und-lehre) · [QA und Testen](i18n/de/areas/tecnologia/qa-testes.md#-ki-für-qa-und-testen) · [Buchhaltung und Steuern](i18n/de/areas/negocios/contabilidade.md#-ki-für-buchhaltung-und-steuern) · [UI/UX-Design](i18n/de/areas/criacao/design-ui-ux.md#-ki-für-uiux-design).
@@ -262,15 +262,15 @@
 
 | Kennzahl | Wert |
 |---|---|
-| 🔗 Links im Katalog der Bereiche | 17357 |
-| 🧬 Eindeutige URLs im Katalog | 15493 |
+| 🔗 Links im Katalog der Bereiche | 17358 |
+| 🧬 Eindeutige URLs im Katalog | 15494 |
 | 🗂️ Sektoren / Bereiche | 9 / 72 |
-| ⭐ Handverlesene Essentials | 1998 |
-| 🤖 KI-Links in den Bereichen | 2465 |
+| ⭐ Handverlesene Essentials | 1999 |
+| 🤖 KI-Links in den Bereichen | 2466 |
 | 🧠 KI-Repositories pro Beruf (eindeutig) | 38000 (26307) |
 | 📋 Als Quelle genutzte kuratierte Listen | 397 |
 | 🌍 Sprachen des Guides | 12 |
-| 🧾 Nach Typ | 🌐 Website 8638 · 📦 Repository 6084 · 🛠️ Tool 661 · 📖 Dokumentation 616 · 🎓 Kurs 281 · 📋 Awesome-Liste 224 · 👥 Community 183 · 🎬 Video 174 · 📚 Buch 150 · 📱 App 137 · 📺 Kanal 118 · 📄 Fachartikel 91 |
+| 🧾 Nach Typ | 🌐 Website 8638 · 📦 Repository 6084 · 🛠️ Tool 662 · 📖 Dokumentation 616 · 🎓 Kurs 281 · 📋 Awesome-Liste 224 · 👥 Community 183 · 🎬 Video 174 · 📚 Buch 150 · 📱 App 137 · 📺 Kanal 118 · 📄 Fachartikel 91 |
 
 | Sektor | Inhalt | Bereiche | 🔗 Links |
 |---|---|:--:|:--:|
@@ -280,7 +280,7 @@
 | [🎬 Design und Kreation](i18n/de/areas/criacao/README.md) | Design, Video, Film, audiovisuelle Ressourcen, Fotografie, Animation, Audio und Schreiben. | 9 | 1895 |
 | [📈 Marketing und Vertrieb](i18n/de/areas/marketing-vendas/README.md) | Digitales Marketing, bezahlter Traffic, SEO, soziale Netzwerke, Vertrieb und E-Commerce. | 6 | 1170 |
 | [💼 Wirtschaft und Management](i18n/de/areas/negocios/README.md) | Unternehmertum, Produkt, Projekte, Finanzen, Personal und Recht. | 8 | 1622 |
-| [🔬 Wissenschaft, Gesundheit und Bildung](i18n/de/areas/ciencia-educacao/README.md) | Exakte und Biowissenschaften, Gesundheit, Geisteswissenschaften, Sprachen und Lehre. | 11 | 2238 |
+| [🔬 Wissenschaft, Gesundheit und Bildung](i18n/de/areas/ciencia-educacao/README.md) | Exakte und Biowissenschaften, Gesundheit, Geisteswissenschaften, Sprachen und Lehre. | 11 | 2239 |
 | [🧭 Karriere und Produktivität](i18n/de/areas/carreira/README.md) | Stellen, Remote-Arbeit, Freelancing, Produktivität, Communities und Barrierefreiheit. | 5 | 997 |
 | [🧰 Tools und Hilfsprogramme](i18n/de/areas/ferramentas/README.md) | Online-Tools, Apps nach System, Self-Hosting, APIs und kostenlose Ressourcen. | 9 | 2373 |
 

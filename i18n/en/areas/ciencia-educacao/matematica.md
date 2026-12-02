@@ -1,6 +1,6 @@
 # ➗ Mathematics and Statistics
 
-> From basic to advanced, statistics, calculus, and linear algebra. **210 links** in this area: 15 hand-picked essentials, 40 on artificial intelligence, and 155 gathered from 5 curated lists.
+> From basic to advanced, statistics, calculus, and linear algebra. **211 links** in this area: 15 hand-picked essentials, 41 on artificial intelligence, and 155 gathered from 5 curated lists.
 
 [← 🔬 Science, Health, and Education](README.md) · [🗂️ Area catalog](../CATALOGO.md) · [🏠 Home](../../../../README.en.md)
 
@@ -11,7 +11,7 @@
 > Jump straight to the section you need; the number next to each is its link count.
 
 [⭐ Start here](#-start-here) <sub>15</sub> <br>
-[🤖 AI for Mathematics and Statistics](#-ai-for-mathematics-and-statistics) <sub>40</sub> <br>
+[🤖 AI for Mathematics and Statistics](#-ai-for-mathematics-and-statistics) <sub>41</sub> <br>
 [🟢 Linear Algebra](#-linear-algebra) <sub>12</sub> <br>
 [🟠 AP or College Calculus BC](#-ap-or-college-calculus-bc) <sub>7</sub> <br>
 [🟢 Multivariable Calculus](#-multivariable-calculus) <sub>7</sub> <br>
@@ -52,6 +52,7 @@
 
 - [Lean Copilot](https://github.com/lean-dojo/LeanCopilot) - It integrates LLMs to the Lean evidence assistant to suggest tactics, premises and search for proof automatically; open source.
 - [LeanDojo (Caltech)](https://leandojo.org/) - Caltech Group Portal with LeanDojo, LeanAgent, LeanCopilot and IA-assisted formal test benchmarks; free and open.
+- [TheoremOS Practice](https://app.theoremos.top/practice.html?lang=en) - Demonstração interativa gratuita para acompanhar uma tentativa de prova em Lean 4, ler o diagnóstico e conferir a correção.
 - [Aristotle (Harmonic)](https://aristotle.harmonic.fun/) - AI agent that generates evidence and formalizations in Lean from utterances in natural language, with machine verification.
 - [Wolfram AI Assistant](https://www.wolfram.com/notebook-assistant-llm-kit/) - Assistant with LLM within Mathematica/Wolfram/One that converts natural language into Wolfram code; paid (included in subscriptions).
 - [Mathpix](https://mathpix.com/) - OCR with AI that converts formulas into images and PDFs to LaTeX, Markdown and DOCX; has free trial and paid plans.

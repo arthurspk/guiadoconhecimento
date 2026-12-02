@@ -6,7 +6,7 @@
 
 ## 🎯 A proposta
 
-> O **Guia do Conhecimento** é um mapa de conhecimento aberto e gratuito: **55357 links** organizados em **9 setores**, **72 áreas** e **38 profissões**, para que **qualquer pessoa** encontre os melhores sites, cursos, ferramentas, repositórios, listas awesome, comunidades e utilitários da sua área: desenvolvimento, dados, segurança, design, edição de vídeo, cinema, fotografia, música, marketing, tráfego pago, vendas, finanças, direito, saúde, ciência, educação, idiomas e muito mais. Cada área começa com **essenciais escolhidos a dedo**, traz uma seção de **inteligência artificial aplicada àquela profissão** e segue com os links das melhores listas curadas da comunidade. Cada profissão tem ainda **1000 repositórios de IA**. Todo link tem descrição, e o guia inteiro está em **12 idiomas**.
+> O **Guia do Conhecimento** é um mapa de conhecimento aberto e gratuito: **55358 links** organizados em **9 setores**, **72 áreas** e **38 profissões**, para que **qualquer pessoa** encontre os melhores sites, cursos, ferramentas, repositórios, listas awesome, comunidades e utilitários da sua área: desenvolvimento, dados, segurança, design, edição de vídeo, cinema, fotografia, música, marketing, tráfego pago, vendas, finanças, direito, saúde, ciência, educação, idiomas e muito mais. Cada área começa com **essenciais escolhidos a dedo**, traz uma seção de **inteligência artificial aplicada àquela profissão** e segue com os links das melhores listas curadas da comunidade. Cada profissão tem ainda **1000 repositórios de IA**. Todo link tem descrição, e o guia inteiro está em **12 idiomas**.
 
 - 🗂️ [Catálogo de áreas](areas/CATALOGO.md): todas as 72 áreas, por setor, com a contagem de links.
 - 🧭 [Trilhas por profissão](trilhas/README.md): 38 trilhas, de desenvolvedor(a) front-end a filmmaker, de gestor(a) de tráfego a professor(a).
@@ -134,7 +134,7 @@
   - [👥 RH e Gestão de Pessoas](areas/negocios/rh-pessoas.md) — Recrutamento, cultura, onboarding, remuneração e liderança.
   - [⚖️ Jurídico e Direito](areas/negocios/juridico.md) — Legislação, direito digital, contratos e lawtech.
   - [🛟 Atendimento e Customer Success](areas/negocios/atendimento-suporte.md) — Suporte, sucesso do cliente, help desk e base de conhecimento.
-- [🔬 **Ciência, Saúde e Educação**](areas/ciencia-educacao/README.md) — 🔗 2238
+- [🔬 **Ciência, Saúde e Educação**](areas/ciencia-educacao/README.md) — 🔗 2239
   - [➗ Matemática e Estatística](areas/ciencia-educacao/matematica.md) — Do básico ao avançado, estatística, cálculo e álgebra linear.
   - [🔭 Física e Astronomia](areas/ciencia-educacao/fisica-astronomia.md) — Física, astronomia, astrofísica e ciência espacial.
   - [⚗️ Química](areas/ciencia-educacao/quimica.md) — Química geral, computacional e ferramentas de laboratório.
@@ -208,7 +208,7 @@
 
 ## 🤖 IA em todas as áreas
 
-> Toda página de área tem uma seção de IA: 2465 links de IA no total, 734 deles essenciais escolhidos a dedo. Ferramentas da profissão, skills, plugins e MCPs para agentes, cursos gratuitos, guias de prompt, regulação e uso responsável.
+> Toda página de área tem uma seção de IA: 2466 links de IA no total, 735 deles essenciais escolhidos a dedo. Ferramentas da profissão, skills, plugins e MCPs para agentes, cursos gratuitos, guias de prompt, regulação e uso responsável.
 
 - [🤖 **IA para todas as áreas**](ia/README.md): a seção de IA de cada área, por setor, num lugar só.
 - 💡 Exemplos: [Edição de Vídeo](areas/criacao/edicao-de-video.md#-ia-para-edição-de-vídeo) · [Tráfego Pago](areas/marketing-vendas/trafego-pago.md#-ia-para-tráfego-pago) · [Jurídico e Direito](areas/negocios/juridico.md#-ia-para-jurídico-e-direito) · [Medicina e Saúde](areas/ciencia-educacao/saude.md#-ia-para-medicina-e-saúde) · [Educação e Ensino](areas/ciencia-educacao/educacao.md#-ia-para-educação-e-ensino) · [QA e Testes](areas/tecnologia/qa-testes.md#-ia-para-qa-e-testes) · [Contabilidade e Fiscal](areas/negocios/contabilidade.md#-ia-para-contabilidade-e-fiscal) · [Design UI/UX](areas/criacao/design-ui-ux.md#-ia-para-design-uiux).
@@ -262,15 +262,15 @@
 
 | Indicador | Valor |
 |---|---|
-| 🔗 Links no catálogo de áreas | 17357 |
-| 🧬 URLs únicas no catálogo | 15493 |
+| 🔗 Links no catálogo de áreas | 17358 |
+| 🧬 URLs únicas no catálogo | 15494 |
 | 🗂️ Setores / áreas | 9 / 72 |
-| ⭐ Essenciais escolhidos a dedo | 1998 |
-| 🤖 Links de IA nas áreas | 2465 |
+| ⭐ Essenciais escolhidos a dedo | 1999 |
+| 🤖 Links de IA nas áreas | 2466 |
 | 🧠 Repositórios de IA por profissão (únicos) | 38000 (26307) |
 | 📋 Listas curadas usadas como fonte | 397 |
 | 🌍 Idiomas do guia | 12 |
-| 🧾 Por tipo | 🌐 site 8638 · 📦 repositório 6084 · 🛠️ ferramenta 661 · 📖 documentação 616 · 🎓 curso 281 · 📋 lista awesome 224 · 👥 comunidade 183 · 🎬 vídeo 174 · 📚 livro 150 · 📱 app 137 · 📺 canal 118 · 📄 artigo científico 91 |
+| 🧾 Por tipo | 🌐 site 8638 · 📦 repositório 6084 · 🛠️ ferramenta 662 · 📖 documentação 616 · 🎓 curso 281 · 📋 lista awesome 224 · 👥 comunidade 183 · 🎬 vídeo 174 · 📚 livro 150 · 📱 app 137 · 📺 canal 118 · 📄 artigo científico 91 |
 
 | Setor | O que cobre | Áreas | 🔗 Links |
 |---|---|:--:|:--:|
@@ -280,7 +280,7 @@
 | [🎬 Design e Criação](areas/criacao/README.md) | Design, vídeo, cinema, recursos de audiovisual, fotografia, animação, áudio e escrita. | 9 | 1895 |
 | [📈 Marketing e Vendas](areas/marketing-vendas/README.md) | Marketing digital, tráfego pago, SEO, redes sociais, vendas e e-commerce. | 6 | 1170 |
 | [💼 Negócios e Gestão](areas/negocios/README.md) | Empreendedorismo, produto, projetos, finanças, pessoas e jurídico. | 8 | 1622 |
-| [🔬 Ciência, Saúde e Educação](areas/ciencia-educacao/README.md) | Ciências exatas e biológicas, saúde, humanidades, idiomas e ensino. | 11 | 2238 |
+| [🔬 Ciência, Saúde e Educação](areas/ciencia-educacao/README.md) | Ciências exatas e biológicas, saúde, humanidades, idiomas e ensino. | 11 | 2239 |
 | [🧭 Carreira e Produtividade](areas/carreira/README.md) | Vagas, trabalho remoto, freelas, produtividade, comunidades e acessibilidade. | 5 | 997 |
 | [🧰 Ferramentas e Utilitários](areas/ferramentas/README.md) | Ferramentas online, apps por sistema, self-hosting, APIs e recursos gratuitos. | 9 | 2373 |
 

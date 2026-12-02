@@ -6,7 +6,7 @@
 
 ## 🎯 L'idea
 
-> **Guia do Conhecimento** è una mappa della conoscenza aperta e gratuita: **55357 link** organizzati in **9 settori**, **72 aree** e **38 professioni**, perché **chiunque** trovi i migliori siti, corsi, strumenti, repository, liste awesome, community e utility del proprio campo: sviluppo, dati, sicurezza, design, montaggio video, cinema, fotografia, musica, marketing, traffico a pagamento, vendite, finanza, diritto, salute, scienza, istruzione, lingue e molto altro. Ogni area parte da **essenziali scelti a mano**, offre una sezione di **intelligenza artificiale applicata a quella professione** e prosegue con i link delle migliori liste curate dalla community. Ogni professione ha inoltre **1000 repository di IA**. Ogni link ha una descrizione, e l'intera guida è disponibile in **12 lingue**.
+> **Guia do Conhecimento** è una mappa della conoscenza aperta e gratuita: **55358 link** organizzati in **9 settori**, **72 aree** e **38 professioni**, perché **chiunque** trovi i migliori siti, corsi, strumenti, repository, liste awesome, community e utility del proprio campo: sviluppo, dati, sicurezza, design, montaggio video, cinema, fotografia, musica, marketing, traffico a pagamento, vendite, finanza, diritto, salute, scienza, istruzione, lingue e molto altro. Ogni area parte da **essenziali scelti a mano**, offre una sezione di **intelligenza artificiale applicata a quella professione** e prosegue con i link delle migliori liste curate dalla community. Ogni professione ha inoltre **1000 repository di IA**. Ogni link ha una descrizione, e l'intera guida è disponibile in **12 lingue**.
 
 - 🗂️ [Catalogo delle aree](i18n/it/areas/CATALOGO.md): tutte le 72 aree, per settore, con il conteggio dei link.
 - 🧭 [Percorsi per professione](i18n/it/trilhas/README.md): 38 percorsi, da Front-end Developer a filmmaker, da traffic manager a insegnante.
@@ -134,7 +134,7 @@
   - [👥 HR e Gestione delle Persone](i18n/it/areas/negocios/rh-pessoas.md) — Selezione, cultura, onboarding, retribuzione e leadership.
   - [⚖️ Legale e Diritto](i18n/it/areas/negocios/juridico.md) — Normativa, diritto digitale, contratti e lawtech.
   - [🛟 Assistenza Clienti e Customer Success](i18n/it/areas/negocios/atendimento-suporte.md) — Supporto, customer success, help desk e knowledge base.
-- [🔬 **Scienza, Salute e Istruzione**](i18n/it/areas/ciencia-educacao/README.md) — 🔗 2238
+- [🔬 **Scienza, Salute e Istruzione**](i18n/it/areas/ciencia-educacao/README.md) — 🔗 2239
   - [➗ Matematica e Statistica](i18n/it/areas/ciencia-educacao/matematica.md) — Dalle basi al livello avanzato, statistica, analisi e algebra lineare.
   - [🔭 Fisica e Astronomia](i18n/it/areas/ciencia-educacao/fisica-astronomia.md) — Fisica, astronomia, astrofisica e scienza dello spazio.
   - [⚗️ Chimica](i18n/it/areas/ciencia-educacao/quimica.md) — Chimica generale, computazionale e strumenti da laboratorio.
@@ -208,7 +208,7 @@
 
 ## 🤖 IA in tutte le aree
 
-> Ogni pagina di area ha una sezione di IA: 2465 link di IA in totale, 734 dei quali essenziali scelti a mano. Strumenti della professione, skill, plugin e MCP per agenti, corsi gratuiti, guide ai prompt, regolamentazione e uso responsabile.
+> Ogni pagina di area ha una sezione di IA: 2466 link di IA in totale, 735 dei quali essenziali scelti a mano. Strumenti della professione, skill, plugin e MCP per agenti, corsi gratuiti, guide ai prompt, regolamentazione e uso responsabile.
 
 - [🤖 **IA per tutte le aree**](i18n/it/ia/README.md): la sezione di IA di ogni area, per settore, in un unico posto.
 - 💡 Esempi: [Montaggio Video](i18n/it/areas/criacao/edicao-de-video.md#-ia-per-montaggio-video) · [Traffico a Pagamento](i18n/it/areas/marketing-vendas/trafego-pago.md#-ia-per-traffico-a-pagamento) · [Legale e Diritto](i18n/it/areas/negocios/juridico.md#-ia-per-legale-e-diritto) · [Medicina e Salute](i18n/it/areas/ciencia-educacao/saude.md#-ia-per-medicina-e-salute) · [Istruzione e Insegnamento](i18n/it/areas/ciencia-educacao/educacao.md#-ia-per-istruzione-e-insegnamento) · [QA e Test](i18n/it/areas/tecnologia/qa-testes.md#-ia-per-qa-e-test) · [Contabilità e Fisco](i18n/it/areas/negocios/contabilidade.md#-ia-per-contabilità-e-fisco) · [Design UI/UX](i18n/it/areas/criacao/design-ui-ux.md#-ia-per-design-uiux).
@@ -262,15 +262,15 @@
 
 | Indicatore | Valore |
 |---|---|
-| 🔗 Link nel catalogo delle aree | 17357 |
-| 🧬 URL univoci nel catalogo | 15493 |
+| 🔗 Link nel catalogo delle aree | 17358 |
+| 🧬 URL univoci nel catalogo | 15494 |
 | 🗂️ Settori / aree | 9 / 72 |
-| ⭐ Essenziali scelti a mano | 1998 |
-| 🤖 Link di IA nelle aree | 2465 |
+| ⭐ Essenziali scelti a mano | 1999 |
+| 🤖 Link di IA nelle aree | 2466 |
 | 🧠 Repository di IA per professione (univoci) | 38000 (26307) |
 | 📋 Liste curate usate come fonte | 397 |
 | 🌍 Lingue della guida | 12 |
-| 🧾 Per tipo | 🌐 sito 8638 · 📦 repository 6084 · 🛠️ strumento 661 · 📖 documentazione 616 · 🎓 corso 281 · 📋 lista awesome 224 · 👥 community 183 · 🎬 video 174 · 📚 libro 150 · 📱 app 137 · 📺 canale 118 · 📄 articolo scientifico 91 |
+| 🧾 Per tipo | 🌐 sito 8638 · 📦 repository 6084 · 🛠️ strumento 662 · 📖 documentazione 616 · 🎓 corso 281 · 📋 lista awesome 224 · 👥 community 183 · 🎬 video 174 · 📚 libro 150 · 📱 app 137 · 📺 canale 118 · 📄 articolo scientifico 91 |
 
 | Settore | Cosa copre | Aree | 🔗 Link |
 |---|---|:--:|:--:|
@@ -280,7 +280,7 @@
 | [🎬 Design e Creatività](i18n/it/areas/criacao/README.md) | Design, video, cinema, risorse audiovisive, fotografia, animazione, audio e scrittura. | 9 | 1895 |
 | [📈 Marketing e Vendite](i18n/it/areas/marketing-vendas/README.md) | Marketing digitale, traffico a pagamento, SEO, social media, vendite ed e-commerce. | 6 | 1170 |
 | [💼 Business e Gestione](i18n/it/areas/negocios/README.md) | Imprenditoria, prodotto, progetti, finanza, persone e legale. | 8 | 1622 |
-| [🔬 Scienza, Salute e Istruzione](i18n/it/areas/ciencia-educacao/README.md) | Scienze esatte e biologiche, salute, discipline umanistiche, lingue e insegnamento. | 11 | 2238 |
+| [🔬 Scienza, Salute e Istruzione](i18n/it/areas/ciencia-educacao/README.md) | Scienze esatte e biologiche, salute, discipline umanistiche, lingue e insegnamento. | 11 | 2239 |
 | [🧭 Carriera e Produttività](i18n/it/areas/carreira/README.md) | Offerte di lavoro, lavoro da remoto, freelance, produttività, community e accessibilità. | 5 | 997 |
 | [🧰 Strumenti e Utility](i18n/it/areas/ferramentas/README.md) | Strumenti online, app per sistema, self-hosting, API e risorse gratuite. | 9 | 2373 |
 

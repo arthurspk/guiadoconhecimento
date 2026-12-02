@@ -1,6 +1,6 @@
 # 🤖 各领域的 AI
 
-> 人工智能已经改变了几乎所有职业的工作方式。本指南共有 **2465 个 AI 链接**，其中 **734 个为精选**，分布在各个领域：每个领域页面都有一个 AI 章节，包含该职业的工具、skills、MCP、课程、提示词指南和负责任使用的页面。
+> 人工智能已经改变了几乎所有职业的工作方式。本指南共有 **2466 个 AI 链接**，其中 **735 个为精选**，分布在各个领域：每个领域页面都有一个 AI 章节，包含该职业的工具、skills、MCP、课程、提示词指南和负责任使用的页面。
 
 [🏠 首页](../../../README.zh.md) · [🗂️ 领域目录](../areas/CATALOGO.md) · [🧠 按职业划分的 AI 仓库](profissoes/README.md) · [📖 如何负责任地使用 AI](../../../docs/09-ia-em-todas-as-areas.md)
 
@@ -437,7 +437,7 @@
 
 | 领域 | 🤖 AI 链接 | 查看章节 |
 |---|:--:|---|
-| ➗ 数学与统计 | 40 | [🤖 数学与统计 中的 AI](../areas/ciencia-educacao/matematica.md#-数学与统计-中的-ai) |
+| ➗ 数学与统计 | 41 | [🤖 数学与统计 中的 AI](../areas/ciencia-educacao/matematica.md#-数学与统计-中的-ai) |
 | 🔭 物理与天文 | 11 | [🤖 物理与天文 中的 AI](../areas/ciencia-educacao/fisica-astronomia.md#-物理与天文-中的-ai) |
 | ⚗️ 化学 | 40 | [🤖 化学 中的 AI](../areas/ciencia-educacao/quimica.md#-化学-中的-ai) |
 | 🧬 生物学与生物信息学 | 38 | [🤖 生物学与生物信息学 中的 AI](../areas/ciencia-educacao/biologia.md#-生物学与生物信息学-中的-ai) |
@@ -455,7 +455,7 @@
 
 - [Lean Copilot](https://github.com/lean-dojo/LeanCopilot) - 它将LLMs整合到Lean证据助理中,以自动建议战术,场地和寻找证据;开源.
 - [LeanDojo (Caltech)](https://leandojo.org/) - 加州理工集团门户网站有"精度","精度","精度驾驶员"和IA辅助的正式测试基准;免费开放.
-- [Aristotle (Harmonic)](https://aristotle.harmonic.fun/) - AI代理,通过自然语言的语音生成利恩语中的证据和形式化,并进行机器验证.
+- [TheoremOS Practice](https://app.theoremos.top/practice.html?lang=en) - Demonstração interativa gratuita para acompanhar uma tentativa de prova em Lean 4, ler o diagnóstico e conferir a correção.
 
 **🔭 物理与天文**
 
