@@ -8172,6 +8172,15 @@
   "area": "idiomas"
  },
  {
+  "nome": "One Tone Off",
+  "url": "https://zigrove.com/learn/one-tone-off.html",
+  "descricao": "Jogo sem cadastro para distinguir os tons de três pares de palavras em mandarim, com voz sintética e perguntas em inglês.",
+  "tipo": "ferramenta",
+  "idioma": "en",
+  "gratuito": true,
+  "area": "idiomas"
+ },
+ {
   "nome": "Language Transfer",
   "url": "https://www.languagetransfer.org/",
   "descricao": "Cursos de áudio gratuitos de espanhol, francês, alemão, italiano e outros.",
